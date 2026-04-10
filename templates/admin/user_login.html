@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign In — CollegeDB</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/css/admin.css">
+  <style>
+    .pw-wrap { position: relative; }
+    .pw-wrap input { padding-right: 44px; }
+    .pw-toggle {
+      position: absolute; right: 12px; top: 50%; transform: translateY(-50%);
+      background: none; border: none; cursor: pointer; color: var(--text-muted);
+      padding: 0; display: flex; align-items: center;
+    }
+    .pw-toggle:hover { color: var(--text-soft); }
+    .pw-toggle svg { width: 18px; height: 18px; }
+    .extra-links {
+      display: flex; flex-direction: column; gap: 8px; margin-top: 14px; text-align: center;
+    }
+    .extra-links a {
+      color: var(--text-muted); text-decoration: none; font-size: .85rem; transition: color 0.2s;
+    }
+    .extra-links a:hover { color: var(--link); }
+  </style>
+</head>
+<body>
+  <button class="theme-toggle" id="themeToggle" onclick="toggleTheme()" title="Toggle theme" aria-label="Toggle theme"></button>
+
+  <div class="login-wrap">
+    <div class="logo">🎓</div>
+    <div class="logo-text">CollegeDB</div>
+    <div class="logo-sub">Sign in to your account</div>
+
+    <div class="card">
+      {% if error %}
+      <div class="error">{{ error }}</div>
+      {% endif %}
+
+      <form method="post" action="/login">
+        <div class="form-group">
+          <label for="username">Username</label>
+          <input type="text" id="username" name="username" autocomplete="username" required autofocus>
+        </div>
+        <div class="form-group">
+          <label for="password">Password</label>
+          <div class="pw-wrap">
+            <input type="password" id="password" name="password" autocomplete="current-password" required>
+            <button type="button" class="pw-toggle" onclick="togglePw('password', this)" aria-label="Show password">
+              <svg id="eye-password" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M2.458 12C3.732 7.943 7.523 5 12 5c4.477 0 8.268 2.943 9.542 7
+                     -1.274 4.057-5.065 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+        <button type="submit" class="btn-login">Sign In</button>
+      </form>
+    </div>
+
+    <div class="extra-links">
+      <a href="/forgot-password">Forgot password?</a>
+      <a href="/register">Don't have an account? Register</a>
+      <a href="javascript:history.back()">← Back</a>
+    </div>
+  </div>
+
+  <script src="/static/js/theme.js"></script>
+  <script>
+    function togglePw(fieldId, btn) {
+      const input = document.getElementById(fieldId);
+      const isHidden = input.type === 'password';
+      input.type = isHidden ? 'text' : 'password';
+      btn.querySelector('svg').style.opacity = isHidden ? '0.5' : '1';
+    }
+  </script>
+</body>
+</html>

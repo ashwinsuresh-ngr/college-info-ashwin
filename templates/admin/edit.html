@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Edit — {{ college.college_name }}</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/css/admin.css">
+  <style>
+    body { padding: 0; }
+
+    /* ── Top bar ── */
+    .etop {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 200;
+      height: 56px; display: flex; align-items: center; justify-content: space-between;
+      padding: 0 28px; background: var(--surface); border-bottom: 1px solid var(--border);
+    }
+    .etop-left { display: flex; align-items: center; gap: 16px; }
+    .etop-title { font-size: 14px; font-weight: 700; color: var(--text-heading); }
+    .etop-sub   { font-size: 12px; color: var(--text-muted); }
+
+    /* ── Layout ── */
+    .edit-wrap {
+      display: flex; min-height: 100vh; padding-top: 56px;
+    }
+
+    /* ── Sidebar ── */
+    .edit-side {
+      width: 210px; flex-shrink: 0; background: #1e293b;
+      padding: 18px 10px; position: sticky; top: 56px;
+      height: calc(100vh - 56px); overflow-y: auto;
+      display: flex; flex-direction: column; gap: 3px;
+    }
+    .side-lbl {
+      font-size: .65rem; color: #475569; text-transform: uppercase;
+      letter-spacing: .1em; font-weight: 600; padding: 4px 10px 8px;
+    }
+    .side-btn {
+      display: flex; align-items: center; gap: 8px;
+      padding: 9px 12px; border-radius: 8px;
+      background: none; border: none; cursor: pointer;
+      font-size: .82rem; font-family: inherit;
+      color: #94a3b8; text-align: left; width: 100%;
+      transition: background 0.15s, color 0.15s;
+    }
+    .side-btn:hover  { background: #334155; color: #e2e8f0; }
+    .side-btn.active { background: #334155; color: #60a5fa; font-weight: 600; }
+
+    /* ── Main ── */
+    .edit-main {
+      flex: 1; padding: 28px 40px; background: var(--bg); overflow-y: auto;
+    }
+
+    /* ── Section panels ── */
+    .sec { display: none; animation: fadeUp 0.3s ease both; }
+    .sec.active { display: block; }
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(10px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ── Section heading ── */
+    .sec-head {
+      font-size: 1rem; font-weight: 700; color: var(--text-heading);
+      margin-bottom: 20px; padding-bottom: 12px; border-bottom: 1px solid var(--border);
+      display: flex; align-items: center; gap: 8px;
+    }
+
+    /* ── Form grid ── */
+    .fg2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .fg3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 14px; }
+    .fg1 { display: grid; grid-template-columns: 1fr; gap: 14px; }
+    .span2 { grid-column: 1 / -1; }
+
+    .fld { display: flex; flex-direction: column; gap: 5px; }
+    .fld label {
+      font-size: .68rem; color: var(--text-muted);
+      text-transform: uppercase; letter-spacing: .06em; font-weight: 500;
+    }
+    .fld input, .fld select {
+      background: var(--surface-input); border: 1px solid var(--border);
+      color: var(--text); padding: 9px 12px; border-radius: 8px;
+      font-size: .88rem; font-family: inherit; width: 100%;
+      transition: border-color .2s;
+    }
+    .fld input:focus, .fld select:focus { outline: none; border-color: var(--accent); }
+
+    /* ── Save bar per section ── */
+    .sec-save-bar {
+      display: flex; align-items: center; gap: 12px; margin-top: 24px;
+      padding-top: 16px; border-top: 1px solid var(--border);
+    }
+    .btn-sec-save {
+      background: var(--accent); color: #fff; border: none;
+      padding: 9px 28px; border-radius: 8px; cursor: pointer;
+      font-size: .88rem; font-weight: 600; font-family: inherit;
+      transition: background 0.2s;
+    }
+    .btn-sec-save:hover { background: var(--accent-hover); }
+    .btn-sec-save:disabled { opacity: 0.6; cursor: not-allowed; }
+    .sec-save-msg { font-size: 12px; color: #22c55e; }
+    .sec-save-msg.err { color: #f87171; }
+
+    /* ── Dept block ── */
+    .dept-blk {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 12px; padding: 18px; margin-bottom: 14px;
+      transition: border-color 0.2s;
+    }
+    .dept-blk:hover { border-color: var(--accent); }
+    .dept-blk-hdr {
+      display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px;
+    }
+    .dept-blk-name { font-size: .88rem; font-weight: 700; color: var(--text-heading); }
+    .tp-lbl {
+      font-size: .68rem; color: var(--text-muted); text-transform: uppercase;
+      letter-spacing: .06em; font-weight: 600; margin: 12px 0 8px;
+    }
+
+    /* ── Alumni grid ── */
+    .alumni-grid-edit {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 18px;
+    }
+    .alumni-panel {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 12px; padding: 16px;
+    }
+    .alumni-panel-hdr {
+      font-size: .8rem; font-weight: 700; color: var(--text-heading);
+      margin-bottom: 12px; padding-bottom: 8px; border-bottom: 1px solid var(--border);
+      display: flex; align-items: center; gap: 6px;
+    }
+    .alumni-entry { margin-bottom: 10px; }
+    .alumni-entry-lbl {
+      font-size: .65rem; color: var(--text-muted); text-transform: uppercase;
+      letter-spacing: .05em; margin-bottom: 5px;
+    }
+
+    /* ── Buttons ── */
+    .btn-rm {
+      background: rgba(239,68,68,0.1); border: 1px solid rgba(239,68,68,0.25);
+      color: #f87171; border-radius: 6px; cursor: pointer; font-size: 15px;
+      width: 30px; height: 30px; display: flex; align-items: center; justify-content: center;
+      transition: background 0.2s; flex-shrink: 0;
+    }
+    .btn-rm:hover { background: rgba(239,68,68,0.22); }
+    .btn-add {
+      background: none; border: 1.5px dashed var(--border); color: var(--text-muted);
+      border-radius: 8px; padding: 8px; cursor: pointer; font-size: .8rem;
+      font-family: inherit; width: 100%; transition: border-color 0.2s, color 0.2s; margin-top: 4px;
+    }
+    .btn-add:hover { border-color: var(--accent); color: var(--accent); }
+  </style>
+</head>
+<body>
+
+  <!-- Top bar -->
+  <div class="etop">
+    <div class="etop-left">
+      <a href="/admin" style="color:var(--link);text-decoration:none;font-size:.83rem;">← Dashboard</a>
+      <div>
+        <div class="etop-title">{{ college.college_name }}</div>
+        <div class="etop-sub">{{ college.state }} · Rank #{{ college.ranking }}</div>
+      </div>
+    </div>
+    <button class="theme-toggle" id="themeToggle" onclick="toggleTheme()" style="position:static;" aria-label="Toggle theme"></button>
+  </div>
+
+  <div class="edit-wrap">
+
+    <!-- Sidebar -->
+    <aside class="edit-side">
+      <div class="side-lbl">Sections</div>
+      <button class="side-btn active" onclick="show('basic',this)">📋 Basic Info</button>
+      <button class="side-btn" onclick="show('depts',this)">🏛️ Departments</button>
+      <button class="side-btn" onclick="show('alumni',this)">🏅 Notable Alumni</button>
+    </aside>
+
+    <!-- Main -->
+    <main class="edit-main">
+
+      <!-- ── Basic Info ── -->
+      <div class="sec active" id="sec-basic">
+        <div class="sec-head">📋 Basic Information</div>
+        <div class="fg2">
+          <div class="fld span2">
+            <label>College Name</label>
+            <input type="text" id="b_college_name" value="{{ college.college_name }}">
+          </div>
+          <div class="fld">
+            <label>State</label>
+            <select id="b_state">
+              {% for s in ["Tamil Nadu","Telangana","Karnataka"] %}
+              <option value="{{ s }}" {% if college.state==s %}selected{% endif %}>{{ s }}</option>
+              {% endfor %}
+            </select>
+          </div>
+          <div class="fld">
+            <label>Location</label>
+            <input type="text" id="b_location" value="{{ college.location or '' }}">
+          </div>
+          <div class="fld">
+            <label>Ranking</label>
+            <input type="number" id="b_ranking" value="{{ college.ranking or '' }}">
+          </div>
+          <div class="fld">
+            <label>Contact Email</label>
+            <input type="text" id="b_contact_info" value="{{ college.contact_info or '' }}">
+          </div>
+          <div class="fld span2">
+            <label>LinkedIn URL</label>
+            <input type="url" id="b_linkedin" value="{{ college.linkedin or '' }}">
+          </div>
+          <div class="fld span2">
+            <label>Website</label>
+            <input type="url" id="b_website_link" value="{{ college.website_link or '' }}">
+          </div>
+          <div class="fld">
+            <label>Status</label>
+            <select id="b_status">
+              {% set cur = college.status if college.status else 'active' %}
+              <option value="active"   {% if cur == 'active'   %}selected{% endif %}>✅ Active</option>
+              <option value="inactive" {% if cur == 'inactive' %}selected{% endif %}>⛔ Inactive</option>
+              <option value="pending"  {% if cur == 'pending'  %}selected{% endif %}>⏳ Pending</option>
+            </select>
+          </div>
+        </div>
+        <div class="sec-head" style="margin-top:24px;font-size:.9rem;">📊 Placement Stats</div>
+        <div class="fg3">
+          <div class="fld">
+            <label>Total Graduated</label>
+            <input type="number" id="s_graduated_students" value="{{ college.graduated_students or '' }}">
+          </div>
+          <div class="fld">
+            <label>Placed Students</label>
+            <input type="number" id="s_placed_students" value="{{ college.placed_students or '' }}">
+          </div>
+          <div class="fld">
+            <label>Working Abroad</label>
+            <input type="number" id="s_students_working_abroad" value="{{ college.students_working_abroad or '' }}">
+          </div>
+        </div>
+        <div class="sec-save-bar">
+          <button class="btn-sec-save" onclick="saveSection('basic',this)">Save Basic Info</button>
+          <span class="sec-save-msg" id="msg-basic"></span>
+        </div>
+      </div>
+
+      <!-- ── Departments ── -->
+      <div class="sec" id="sec-depts">
+        <div class="sec-head">🏛️ Departments</div>
+        <div id="deptList">
+          {% set depts = college.departments if college.departments else [] %}
+          {% for dept in depts %}
+          <div class="dept-blk" data-idx="{{ loop.index0 }}">
+            <div class="dept-blk-hdr">
+              <span class="dept-blk-name">{{ dept.name }}</span>
+              <button type="button" class="btn-rm" onclick="removeDept(this)">×</button>
+            </div>
+            <div class="fg2">
+              <div class="fld span2">
+                <label>Department Name</label>
+                <input type="text" name="dept_name_{{ loop.index0 }}" value="{{ dept.name }}"
+                  oninput="this.closest('.dept-blk').querySelector('.dept-blk-name').textContent=this.value">
+              </div>
+              <div class="fld">
+                <label>HOD Name</label>
+                <input type="text" name="dept_hod_{{ loop.index0 }}" value="{{ dept.hod or '' }}">
+              </div>
+              <div class="fld">
+                <label>Total Students</label>
+                <input type="number" name="dept_students_{{ loop.index0 }}" value="{{ dept.students_count or '' }}">
+              </div>
+              <div class="fld">
+                <label>2025 Placement Count</label>
+                <input type="number" name="dept_placed_{{ loop.index0 }}" value="{{ dept.placement_count_2025 or '' }}">
+              </div>
+            </div>
+            <div class="tp-lbl">🏆 Top Placements</div>
+            {% set tps = dept.top_placements if dept.top_placements else [] %}
+            {% for j in range(3) %}
+            {% set tp = tps[j] if j < tps|length else {} %}
+            <div class="fg3" style="margin-bottom:6px;">
+              <div class="fld">
+                {% if j==0 %}<label>Student Name</label>{% endif %}
+                <input type="text" name="dept_{{ loop.index0 }}_tp_{{ j }}_student" value="{{ tp.student_name if tp else '' }}" placeholder="Student name">
+              </div>
+              <div class="fld">
+                {% if j==0 %}<label>Company</label>{% endif %}
+                <input type="text" name="dept_{{ loop.index0 }}_tp_{{ j }}_company" value="{{ tp.company if tp else '' }}" placeholder="Company">
+              </div>
+              <div class="fld">
+                {% if j==0 %}<label>Package</label>{% endif %}
+                <input type="text" name="dept_{{ loop.index0 }}_tp_{{ j }}_package" value="{{ tp.package if tp else '' }}" placeholder="e.g. 50 LPA">
+              </div>
+            </div>
+            {% endfor %}
+          </div>
+          {% endfor %}
+        </div>
+        <button type="button" class="btn-add" onclick="addDept()">+ Add Department</button>
+        <div class="sec-save-bar">
+          <button class="btn-sec-save" onclick="saveSection('departments',this)">Save Departments</button>
+          <span class="sec-save-msg" id="msg-depts"></span>
+        </div>
+      </div>
+
+      <!-- ── Notable Alumni ── -->
+      <div class="sec" id="sec-alumni">
+        <div class="sec-head">🏅 Notable Alumni</div>
+        {% set alumni = college.notable_alumni if college.notable_alumni else {} %}
+        {% set cats = [
+          ('entrepreneurs','🚀','Entrepreneurs'),
+          ('researchers','🔬','Researchers'),
+          ('managers','📊','Managers'),
+          ('senior_engineers','⚙️','Senior Engineers'),
+        ] %}
+        <div class="alumni-grid-edit">
+          {% for cat_key, cat_icon, cat_label in cats %}
+          {% set people = alumni.get(cat_key, []) if alumni else [] %}
+          <div class="alumni-panel">
+            <div class="alumni-panel-hdr">{{ cat_icon }} {{ cat_label }}</div>
+            {% for i in range(3) %}
+            {% set person = people[i] if i < people|length else {} %}
+            <div class="alumni-entry">
+              <div class="alumni-entry-lbl">Person {{ i+1 }}</div>
+              <div class="fg2">
+                <div class="fld">
+                  <label>Name</label>
+                  <input type="text" name="alumni_{{ cat_key }}_{{ i }}_name"
+                    value="{{ person.name if person else '' }}" placeholder="Full name">
+                </div>
+                <div class="fld">
+                  <label>LinkedIn</label>
+                  <input type="url" name="alumni_{{ cat_key }}_{{ i }}_linkedin"
+                    value="{{ person.linkedin if person and person.linkedin else '' }}"
+                    placeholder="https://linkedin.com/in/...">
+                </div>
+              </div>
+            </div>
+            {% endfor %}
+          </div>
+          {% endfor %}
+        </div>
+        <div class="sec-save-bar">
+          <button class="btn-sec-save" onclick="saveSection('alumni',this)">Save Alumni</button>
+          <span class="sec-save-msg" id="msg-alumni"></span>
+        </div>
+      </div>
+
+    </main>
+  </div>
+
+  <script src="/static/js/theme.js"></script>
+  <script>
+    const COLLEGE_ID = "{{ college._id }}";
+    let deptCount = {{ (college.departments or [])|length }};
+
+    // ── Section nav ──
+    function show(id, btn) {
+      document.querySelectorAll('.sec').forEach(s => s.classList.remove('active'));
+      document.querySelectorAll('.side-btn').forEach(b => b.classList.remove('active'));
+      document.getElementById('sec-' + id).classList.add('active');
+      btn.classList.add('active');
+    }
+
+    // ── Dept helpers ──
+    function addDept() {
+      const i = deptCount++;
+      const div = document.createElement('div');
+      div.className = 'dept-blk'; div.dataset.idx = i;
+      div.innerHTML = `
+        <div class="dept-blk-hdr">
+          <span class="dept-blk-name">New Department</span>
+          <button type="button" class="btn-rm" onclick="removeDept(this)">×</button>
+        </div>
+        <div class="fg2">
+          <div class="fld span2"><label>Department Name</label>
+            <input type="text" name="dept_name_${i}" placeholder="e.g. CSE"
+              oninput="this.closest('.dept-blk').querySelector('.dept-blk-name').textContent=this.value||'New Department'">
+          </div>
+          <div class="fld"><label>HOD Name</label><input type="text" name="dept_hod_${i}" placeholder="Dr. Name"></div>
+          <div class="fld"><label>Total Students</label><input type="number" name="dept_students_${i}" placeholder="0"></div>
+          <div class="fld"><label>2025 Placement Count</label><input type="number" name="dept_placed_${i}" placeholder="0"></div>
+        </div>
+        <div class="tp-lbl">🏆 Top Placements</div>
+        ${[0,1,2].map(j=>`<div class="fg3" style="margin-bottom:6px;">
+          <div class="fld">${j===0?'<label>Student Name</label>':''}<input type="text" name="dept_${i}_tp_${j}_student" placeholder="Student name"></div>
+          <div class="fld">${j===0?'<label>Company</label>':''}<input type="text" name="dept_${i}_tp_${j}_company" placeholder="Company"></div>
+          <div class="fld">${j===0?'<label>Package</label>':''}<input type="text" name="dept_${i}_tp_${j}_package" placeholder="e.g. 50 LPA"></div>
+        </div>`).join('')}`;
+      document.getElementById('deptList').appendChild(div);
+    }
+
+    function removeDept(btn) {
+      btn.closest('.dept-blk').remove();
+      document.querySelectorAll('#deptList .dept-blk').forEach((b, idx) => {
+        b.dataset.idx = idx;
+        b.querySelector('[name^="dept_name_"]').name = `dept_name_${idx}`;
+        b.querySelector('[name^="dept_hod_"]').name  = `dept_hod_${idx}`;
+        b.querySelector('[name^="dept_students_"]').name = `dept_students_${idx}`;
+        b.querySelector('[name^="dept_placed_"]').name   = `dept_placed_${idx}`;
+        [0,1,2].forEach(j => {
+          b.querySelector(`[name$="_tp_${j}_student"]`).name = `dept_${idx}_tp_${j}_student`;
+          b.querySelector(`[name$="_tp_${j}_company"]`).name = `dept_${idx}_tp_${j}_company`;
+          b.querySelector(`[name$="_tp_${j}_package"]`).name = `dept_${idx}_tp_${j}_package`;
+        });
+      });
+      deptCount = document.querySelectorAll('#deptList .dept-blk').length;
+    }
+
+    // ── Collect payloads ──
+    function toInt(v) { const n = parseInt(v); return isNaN(n) ? null : n; }
+    function val(id)  { const el = document.getElementById(id); return el ? el.value.trim() : ''; }
+
+    function payload(section) {
+      if (section === 'basic') return {
+        college_name:            val('b_college_name'),
+        state:                   val('b_state'),
+        location:                val('b_location') || null,
+        ranking:                 toInt(val('b_ranking')),
+        contact_info:            val('b_contact_info') || null,
+        linkedin:                val('b_linkedin') || null,
+        website_link:            val('b_website_link') || null,
+        status:                  val('b_status'),
+        graduated_students:      toInt(val('s_graduated_students')),
+        placed_students:         toInt(val('s_placed_students')),
+        students_working_abroad: toInt(val('s_students_working_abroad')),
+      };
+
+      if (section === 'departments') {
+        const depts = [];
+        document.querySelectorAll('#deptList .dept-blk').forEach((blk, i) => {
+          const g = n => (blk.querySelector(`[name="${n}"]`) || {}).value || '';
+          const gi = n => toInt(g(n));
+          const name = g(`dept_name_${i}`);
+          if (!name) return;
+          const tps = [];
+          for (let j = 0; j < 3; j++) {
+            const sn = g(`dept_${i}_tp_${j}_student`);
+            if (sn) tps.push({ student_name: sn, company: g(`dept_${i}_tp_${j}_company`) || null, package: g(`dept_${i}_tp_${j}_package`) || null });
+          }
+          depts.push({ name, hod: g(`dept_hod_${i}`) || null, students_count: gi(`dept_students_${i}`), placement_count_2025: gi(`dept_placed_${i}`), top_placements: tps });
+        });
+        return { departments: depts };
+      }
+
+      if (section === 'alumni') {
+        const cats = ['entrepreneurs','researchers','managers','senior_engineers'];
+        const alumni = {};
+        cats.forEach(cat => {
+          const entries = [];
+          for (let i = 0; i < 3; i++) {
+            const name = (document.querySelector(`[name="alumni_${cat}_${i}_name"]`) || {}).value || '';
+            const li   = (document.querySelector(`[name="alumni_${cat}_${i}_linkedin"]`) || {}).value || '';
+            if (name) entries.push({ name, linkedin: li || null });
+          }
+          alumni[cat] = entries;
+        });
+        return { notable_alumni: alumni };
+      }
+      return {};
+    }
+
+    // ── Save ──
+    const SEC_MAP = { basic:'basic', stats:'stats', departments:'depts', alumni:'alumni' };
+
+    async function saveSection(section, btn) {
+      const msgId = 'msg-' + SEC_MAP[section];
+      const msg = document.getElementById(msgId);
+      btn.disabled = true; msg.textContent = 'Saving…'; msg.className = 'sec-save-msg';
+      try {
+        const res  = await fetch(`/admin/college/${COLLEGE_ID}/section/${section}`, {
+          method: 'POST', headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload(section)),
+        });
+        const data = await res.json();
+        if (res.ok) {
+          msg.textContent = '✓ Saved'; msg.className = 'sec-save-msg';
+          setTimeout(() => msg.textContent = '', 3000);
+        } else {
+          msg.textContent = data.detail || 'Error'; msg.className = 'sec-save-msg err';
+        }
+      } catch { msg.textContent = 'Network error'; msg.className = 'sec-save-msg err'; }
+      btn.disabled = false;
+    }
+  </script>
+</body>
+</html>

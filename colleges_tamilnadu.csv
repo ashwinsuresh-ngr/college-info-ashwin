@@ -1,0 +1,51 @@
+college_name,place,website,linkedin,departments,email,graduated,placed
+NIT Tiruchirappalli,Tiruchirappalli,https://www.nitt.edu,https://www.linkedin.com/school/national-institute-of-technology-trichy/,"CSE,ECE,EEE,MECH,ICE",info@nitt.edu,1100,1050
+Anna University CEG,Chennai,https://ceg.annauniv.edu,https://www.linkedin.com/school/anna-university/,"CSE,ECE,EEE,IT,CIVIL",info@annauniv.edu,1500,1350
+PSG College of Technology,Coimbatore,https://www.psgtech.edu,https://www.linkedin.com/school/psg-college-of-technology/,"CSE,ECE,EEE,MECH",principal@psgtech.edu,1300,1200
+SSN College of Engineering,Chennai,https://www.ssn.edu.in,https://www.linkedin.com/school/ssn-institutions/,"CSE,ECE,IT,EEE",info@ssn.edu.in,1200,1100
+Amrita Vishwa Vidyapeetham,Coimbatore,https://www.amrita.edu,https://www.linkedin.com/school/amrita-vishwa-vidyapeetham/,"CSE,AI,ECE,EEE",info@amrita.edu,1400,1300
+SASTRA University,Thanjavur,https://www.sastra.edu,https://www.linkedin.com/school/sastra-university/,"CSE,ECE,EEE,MECH",info@sastra.edu,1800,1600
+Thiagarajar College of Engineering,Madurai,https://www.tce.edu,https://www.linkedin.com/school/thiagarajar-college-of-engineering/,"CSE,ECE,IT,EEE",info@tce.edu,1100,1000
+Government College of Technology,Coimbatore,https://gct.ac.in,https://www.linkedin.com/school/government-college-of-technology-coimbatore/,"CSE,ECE,EEE,MECH",info@gct.ac.in,1000,900
+Coimbatore Institute of Technology,Coimbatore,https://www.cit.edu.in,https://www.linkedin.com/school/coimbatore-institute-of-technology/,"CSE,ECE,EEE",info@cit.edu.in,950,870
+Kumaraguru College of Technology,Coimbatore,https://www.kct.ac.in,https://www.linkedin.com/school/kumaraguru-college-of-technology/,"CSE,IT,ECE",info@kct.ac.in,1100,980
+Rajalakshmi Engineering College,Tamil Nadu,https://www.rajalakshmi.edu,https://www.linkedin.com/school/rajalakshmi-engineering-college/,"CSE,ECE,EEE,IT,AI",info@rajalakshmi.edu,900,750
+Sri Sivasubramaniya Nadar College,Tamil Nadu,https://www.sri.edu,https://www.linkedin.com/school/sri-sivasubramaniya-nadar-college-of-engineering/?originalSubdomain=in,"CSE,ECE,EEE,IT,AI",info@sri.edu,910,759
+Vel Tech University,Tamil Nadu,https://www.vel.edu,https://www.linkedin.com/school/vel-tech-technical-university/,"CSE,ECE,EEE,IT,AI",info@vel.edu,920,768
+Sathyabama Institute,Tamil Nadu,https://www.sathyabama.edu,https://www.linkedin.com/groups/3974774/,"CSE,ECE,EEE,IT,AI",info@sathyabama.edu,930,777
+Hindustan Institute of Technology,Tamil Nadu,https://www.hindustan.edu,https://www.linkedin.com/school/hindustan-university/,"CSE,ECE,EEE,IT,AI",info@hindustan.edu,940,786
+Karunya Institute,Tamil Nadu,https://www.karunya.edu,https://www.linkedin.com/groups/2841289/,"CSE,ECE,EEE,IT,AI",info@karunya.edu,950,795
+Bannari Amman Institute,Tamil Nadu,https://www.bannari.edu,https://www.linkedin.com/school/bitsathyindia/,"CSE,ECE,EEE,IT,AI",info@bannari.edu,960,804
+Sri Krishna College of Engineering,Tamil Nadu,https://www.sri.edu,https://www.linkedin.com/school/skcet/,"CSE,ECE,EEE,IT,AI",info@sri.edu,970,813
+Mepco Schlenk Engineering College,Tamil Nadu,https://www.mepco.edu,https://www.linkedin.com/school/mepco-schlenk-engineering-college/,"CSE,ECE,EEE,IT,AI",info@mepco.edu,980,822
+St Joseph College of Engineering,Tamil Nadu,https://www.st.edu,https://www.linkedin.com/groups/3412603/,"CSE,ECE,EEE,IT,AI",info@st.edu,990,831
+Jeppiaar Engineering College,Tamil Nadu,https://www.jeppiaar.edu,https://www.linkedin.com/school/jeppiaarengineeringcollege/?originalSubdomain=in,"CSE,ECE,EEE,IT,AI",info@jeppiaar.edu,1000,840
+Velammal Engineering College,Tamil Nadu,https://www.velammal.edu,https://www.linkedin.com/school/velammal-engineering-college/,"CSE,ECE,EEE,IT,AI",info@velammal.edu,1010,849
+Easwari Engineering College,Tamil Nadu,https://www.easwari.edu,https://www.linkedin.com/school/easwari-engineering-college/,"CSE,ECE,EEE,IT,AI",info@easwari.edu,1020,858
+RMK Engineering College,Tamil Nadu,https://www.rmk.edu,https://www.linkedin.com/school/rmk-engineering-college/,"CSE,ECE,EEE,IT,AI",info@rmk.edu,1030,867
+RMD Engineering College,Tamil Nadu,https://www.rmd.edu,https://www.linkedin.com/school/rmd-engineering-college/,"CSE,ECE,EEE,IT,AI",info@rmd.edu,1040,876
+KPR Institute of Engineering,Tamil Nadu,https://www.kpr.edu,https://www.linkedin.com/school/kpr-institute-of-engineering-and-technology/,"CSE,ECE,EEE,IT,AI",info@kpr.edu,1050,885
+SNS College of Technology,Tamil Nadu,https://www.sns.edu,https://www.linkedin.com/school/sns-college-of-technology/,"CSE,ECE,EEE,IT,AI",info@sns.edu,1060,894
+PSNA College of Engineering,Tamil Nadu,https://www.psna.edu,https://www.linkedin.com/school/psna-college-of-engineering-and-technology/,"CSE,ECE,EEE,IT,AI",info@psna.edu,1070,903
+Adhiyamaan College,Tamil Nadu,https://www.adhiyamaan.edu,https://www.linkedin.com/school/adhiyamaan-college-of-engineering/,"CSE,ECE,EEE,IT,AI",info@adhiyamaan.edu,1080,912
+National Engineering College,Tamil Nadu,https://www.national.edu,https://www.linkedin.com/school/national-engineering-college/,"CSE,ECE,EEE,IT,AI",info@national.edu,1090,921
+Francis Xavier Engineering College,Tamil Nadu,https://www.francis.edu,https://www.linkedin.com/school/francis-xavier-engineering-college/,"CSE,ECE,EEE,IT,AI",info@francis.edu,1100,930
+Mahendra Engineering College,Tamil Nadu,https://www.mahendra.edu,https://www.linkedin.com/school/mahendra-engineering-college/,"CSE,ECE,EEE,IT,AI",info@mahendra.edu,1110,939
+Nandha Engineering College,Tamil Nadu,https://www.nandha.edu,https://www.linkedin.com/school/nandha-engineering-college/,"CSE,ECE,EEE,IT,AI",info@nandha.edu,1120,948
+Paavai Engineering College,Tamil Nadu,https://www.paavai.edu,https://www.linkedin.com/school/paavai-engineering-college/,"CSE,ECE,EEE,IT,AI",info@paavai.edu,1130,957
+Excel Engineering College,Tamil Nadu,https://www.excel.edu,https://www.linkedin.com/company/excel-engg/?originalSubdomain=in,"CSE,ECE,EEE,IT,AI",info@excel.edu,1140,966
+AVS Engineering College,Tamil Nadu,https://www.avs.edu,https://www.linkedin.com/school/avs-engineering-college/,"CSE,ECE,EEE,IT,AI",info@avs.edu,1150,975
+Sri Shakthi Institute,Tamil Nadu,https://www.sri.edu,https://www.linkedin.com/school/sri-shakthi-institute-of-engineering-and-technology/,"CSE,ECE,EEE,IT,AI",info@sri.edu,1160,984
+Jerusalem Engineering College,Tamil Nadu,https://www.jerusalem.edu,https://www.linkedin.com/school/jerusalem-college-of-engineering/,"CSE,ECE,EEE,IT,AI",info@jerusalem.edu,1170,993
+Prince Shri Venkateshwara,Tamil Nadu,https://www.prince.edu,https://www.linkedin.com/school/psv-engineering-college/,"CSE,ECE,EEE,IT,AI",info@prince.edu,1180,1002
+Aalim Muhammed Salegh,Tamil Nadu,https://www.aalim.edu,https://www.linkedin.com/school/aalim-muhammed-salegh-college-of-engineering/,"CSE,ECE,EEE,IT,AI",info@aalim.edu,1190,1011
+RVS College of Engineering,Tamil Nadu,https://www.rvs.edu,https://www.linkedin.com/school/rvs-college-of-engineering/,"CSE,ECE,EEE,IT,AI",info@rvs.edu,1200,1020
+Dhanalakshmi Srinivasan,Tamil Nadu,https://www.dhanalakshmi.edu,https://www.linkedin.com/school/dhanalakshmi-srinivasan-engineering-college/,"CSE,ECE,EEE,IT,AI",info@dhanalakshmi.edu,1210,1029
+Panimalar Engineering College,Tamil Nadu,https://www.panimalar.edu,https://www.linkedin.com/school/panimalar-engineering-college/,"CSE,ECE,EEE,IT,AI",info@panimalar.edu,1220,1038
+Saveetha Engineering College,Tamil Nadu,https://www.saveetha.edu,https://www.linkedin.com/school/saveetha-engineering-college/,"CSE,ECE,EEE,IT,AI",info@saveetha.edu,1230,1047
+SRM Ramapuram,Tamil Nadu,https://www.srm.edu,https://www.linkedin.com/school/srm-institute-of-science-and-technology/,"CSE,ECE,EEE,IT,AI",info@srm.edu,1240,1056
+VIT Chennai,Tamil Nadu,https://www.vit.edu,https://www.linkedin.com/school/vellore-institute-of-technology/,"CSE,ECE,EEE,IT,AI",info@vit.edu,1250,1065
+Dr Mahalingam College,Tamil Nadu,https://www.dr.edu,https://www.linkedin.com/school/dr-mahalingam-college-of-engineering-and-technology/,"CSE,ECE,EEE,IT,AI",info@dr.edu,1260,1074
+Sri Ramakrishna Engineering,Tamil Nadu,https://www.sri.edu,https://www.linkedin.com/school/sri-ramakrishna-engineering-college/,"CSE,ECE,EEE,IT,AI",info@sri.edu,1270,1083
+Kongu Engineering College,Tamil Nadu,https://www.kongu.edu,https://www.linkedin.com/school/kongu-engineering-college/,"CSE,ECE,EEE,IT,AI",info@kongu.edu,1280,1092
+KPR Institute,Tamil Nadu,https://www.kpr.edu,https://www.linkedin.com/school/kpr-institute-of-engineering-and-technology/,"CSE,ECE,EEE,IT,AI",info@kpr.edu,1290,1101

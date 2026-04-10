@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Favorites — CollegeDB</title>
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-NS5XD2S78N"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-NS5XD2S78N');
+  </script>
+  <link rel="icon" type="image/x-icon" href="/static/images/favicon.ico">
+  <link rel="stylesheet" href="/static/css/main.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    .fav-card {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      padding: 20px 24px;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      transition: all 0.2s;
+      position: relative;
+    }
+    .fav-card:hover {
+      border-color: #f59e0b;
+      box-shadow: 0 4px 16px rgba(245,158,11,0.12);
+    }
+    .fav-num {
+      width: 32px; height: 32px;
+      background: rgba(245,158,11,0.12);
+      color: #f59e0b;
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 13px; font-weight: 700;
+      flex-shrink: 0;
+    }
+    .fav-info { flex: 1; min-width: 0; }
+    .fav-info h3 {
+      font-size: 15px; font-weight: 600;
+      color: var(--text); margin-bottom: 4px;
+      white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    }
+    .fav-info .place { font-size: 13px; color: var(--text-muted); margin-bottom: 6px; }
+    .fav-actions { display: flex; gap: 8px; align-items: center; flex-shrink: 0; }
+    .btn-view {
+      padding: 6px 14px;
+      background: var(--accent);
+      color: #fff;
+      border-radius: 7px;
+      text-decoration: none;
+      font-size: 12px;
+      font-weight: 500;
+      transition: background 0.2s;
+      white-space: nowrap;
+    }
+    .btn-view:hover { background: var(--accent-hover); color: #fff; }
+    .btn-remove {
+      padding: 6px 12px;
+      background: none;
+      border: 1.5px solid rgba(239,68,68,0.35);
+      color: #f87171;
+      border-radius: 7px;
+      cursor: pointer;
+      font-size: 12px;
+      font-family: inherit;
+      transition: all 0.2s;
+      white-space: nowrap;
+    }
+    .btn-remove:hover { background: rgba(239,68,68,0.1); border-color: #f87171; }
+    .empty-state {
+      text-align: center;
+      padding: 60px 20px;
+      color: var(--text-muted);
+    }
+    .empty-state .icon { font-size: 48px; margin-bottom: 16px; }
+    .empty-state p { font-size: 15px; margin-bottom: 20px; }
+    .slots {
+      display: flex; gap: 8px; margin-bottom: 24px; flex-wrap: wrap;
+    }
+    .slot {
+      width: 36px; height: 36px; border-radius: 50%;
+      border: 2px solid var(--border);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 14px;
+    }
+    .slot.filled { background: rgba(245,158,11,0.12); border-color: #f59e0b; }
+    .slot.empty { border-style: dashed; color: var(--text-muted); }
+    .page-header {
+      display: flex; align-items: center; justify-content: space-between;
+      margin-bottom: 24px; flex-wrap: wrap; gap: 12px;
+    }
+    .toast {
+      position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%);
+      background: #1e293b; color: #e2e8f0; padding: 10px 22px;
+      border-radius: 8px; font-size: 13px; z-index: 999;
+      opacity: 0; transition: opacity 0.3s; pointer-events: none;
+      border: 1px solid #334155;
+    }
+    .toast.show { opacity: 1; }
+  </style>
+</head>
+<body class="fullscreen">
+  <nav class="kactii-nav">
+    <a href="/colleges" class="kactii-brand">
+      <div class="kactii-logo">K</div>
+      <span class="kactii-brand-name">Kactii</span>
+    </a>
+
+    <div class="kactii-links">
+      <a href="/colleges" class="kactii-link">🏠 Home</a>
+      <a href="/colleges" class="kactii-link">🎓 Academy</a>
+      <a href="/my-favorites" class="kactii-link active">⭐ Favorites</a>
+      <a href="#contact" class="kactii-link">📬 Contact</a>
+    </div>
+
+    <div class="kactii-actions">
+      <span class="kactii-user">👋 {{ username }}</span>
+      <button class="theme-toggle" id="themeToggle" onclick="toggleTheme()" title="Toggle theme" aria-label="Toggle theme" style="position:static;"></button>
+      <a href="/user/logout" class="kactii-btn-logout">Logout</a>
+    </div>
+  </nav>
+
+  <div class="container">
+    <div class="page-header">
+      <div>
+        <h1 style="text-align:left; margin-bottom:4px;">⭐ My Favorites</h1>
+        <p class="subtitle" style="text-align:left; margin-bottom:0;">Your shortlisted colleges</p>
+      </div>
+      <a href="/colleges" class="back-link" style="margin-bottom:0;">← Back to colleges</a>
+    </div>
+
+    <!-- Slot indicators -->
+    <div class="slots">
+      {% for i in range(5) %}
+        {% if i < total %}
+        <div class="slot filled" title="Slot {{ i+1 }} filled">★</div>
+        {% else %}
+        <div class="slot empty" title="Slot {{ i+1 }} empty">+</div>
+        {% endif %}
+      {% endfor %}
+      <span style="font-size:13px; color:var(--text-muted); align-self:center; margin-left:4px;">
+        {{ total }} / 5 slots used
+      </span>
+    </div>
+
+    {% if colleges %}
+    <div class="college-list">
+      {% for college in colleges %}
+      <div class="fav-card" id="fav-{{ college.ranking }}">
+        <div class="fav-num">{{ loop.index }}</div>
+        <div class="fav-info">
+          <h3>{{ college.college_name }}</h3>
+          <p class="place">📍 {{ college.location }}</p>
+          <div class="college-tags">
+            <span class="tag">{{ college.state }}</span>
+            {% if college.nirf_rank %}
+            <span class="nirf-tag">🏆 NIRF #{{ college.nirf_rank }}</span>
+            {% endif %}
+            <span class="tag" style="background:rgba(34,197,94,0.1); color:#22c55e;">
+              Rank #{{ college.ranking }}
+            </span>
+          </div>
+        </div>
+        <div class="college-stats" style="text-align:right;">
+          <span class="stat">{{ college.graduated_students or "—" }} graduated</span>
+          <span class="stat">{{ college.placed_students or "—" }} placed</span>
+        </div>
+        <div class="fav-actions">
+          <a href="/college/{{ college.ranking }}" class="btn-view">View →</a>
+          <button class="btn-remove" onclick="removeFav({{ college.ranking }}, this)">✕ Remove</button>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+
+    {% if total < 5 %}
+    <p style="margin-top:20px; font-size:13px; color:var(--text-muted); text-align:center;">
+      You can add {{ 5 - total }} more college{{ 's' if (5 - total) > 1 else '' }}.
+      <a href="/colleges" style="color:var(--accent); text-decoration:none;">Browse colleges →</a>
+    </p>
+    {% endif %}
+
+    {% else %}
+    <div class="empty-state">
+      <div class="icon">☆</div>
+      <p>You haven't saved any colleges yet.</p>
+      <a href="/colleges" class="btn-view" style="display:inline-block;">Browse colleges →</a>
+    </div>
+    {% endif %}
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="/static/js/theme.js"></script>
+  <script>
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      t.textContent = msg;
+      t.classList.add('show');
+      setTimeout(() => t.classList.remove('show'), 2500);
+    }
+
+    async function removeFav(ranking, btn) {
+      btn.disabled = true;
+      try {
+        const res = await fetch(`/user/favorites/${ranking}`, { method: 'DELETE' });
+        const data = await res.json();
+        if (res.ok) {
+          const card = document.getElementById(`fav-${ranking}`);
+          card.style.transition = 'opacity 0.3s, transform 0.3s';
+          card.style.opacity = '0';
+          card.style.transform = 'translateX(20px)';
+          setTimeout(() => {
+            card.remove();
+            updateSlots();
+            showToast('Removed from favorites');
+          }, 300);
+        } else {
+          showToast(data.detail || 'Something went wrong.');
+          btn.disabled = false;
+        }
+      } catch {
+        showToast('Network error. Please try again.');
+        btn.disabled = false;
+      }
+    }
+
+    function updateSlots() {
+      const remaining = document.querySelectorAll('.fav-card').length;
+      const slots = document.querySelectorAll('.slot');
+      slots.forEach((s, i) => {
+        if (i < remaining) {
+          s.className = 'slot filled';
+          s.textContent = '★';
+          s.title = `Slot ${i+1} filled`;
+        } else {
+          s.className = 'slot empty';
+          s.textContent = '+';
+          s.title = `Slot ${i+1} empty`;
+        }
+      });
+      const counter = document.querySelector('.slots span');
+      if (counter) counter.textContent = `${remaining} / 5 slots used`;
+
+      // renumber cards
+      document.querySelectorAll('.fav-num').forEach((el, i) => {
+        el.textContent = i + 1;
+      });
+
+      if (remaining === 0) {
+        document.querySelector('.college-list').innerHTML = `
+          <div class="empty-state">
+            <div class="icon">☆</div>
+            <p>You haven't saved any colleges yet.</p>
+            <a href="/colleges" class="btn-view" style="display:inline-block;">Browse colleges →</a>
+          </div>`;
+      }
+    }
+  </script>
+</body>
+</html>

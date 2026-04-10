@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ college.college_name }} — CollegeDB</title>
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-NS5XD2S78N"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-NS5XD2S78N');
+  </script>
+  <link rel="icon" type="image/x-icon" href="/static/images/favicon.ico">
+  <link rel="stylesheet" href="/static/css/main.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    /* ── Page entry animations ── */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to   { opacity: 1; }
+    }
+    @keyframes slideRight {
+      from { opacity: 0; transform: translateX(-18px); }
+      to   { opacity: 1; transform: translateX(0); }
+    }
+    @keyframes scaleIn {
+      from { opacity: 0; transform: scale(0.95); }
+      to   { opacity: 1; transform: scale(1); }
+    }
+
+    .anim-hero    { animation: fadeUp    0.5s ease 0.05s both; }
+    .anim-stats   { animation: fadeUp    0.5s ease 0.15s both; }
+    .anim-bar     { animation: fadeIn    0.5s ease 0.25s both; }
+    .anim-col-l   { animation: slideRight 0.5s ease 0.2s both; }
+    .anim-col-r   { animation: slideRight 0.5s ease 0.3s both; }
+    .anim-alumni  { animation: fadeUp    0.5s ease 0.35s both; }
+
+    /* card hover lift */
+    .detail-card {
+      transition: box-shadow 0.22s, transform 0.22s, border-color 0.22s;
+    }
+    .detail-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+      border-color: var(--accent);
+    }
+
+    /* stat row hover */
+    .stat-row { transition: background 0.15s; border-radius: 6px; padding-left: 4px; padding-right: 4px; }
+    .stat-row:hover { background: var(--surface-alt); }
+
+    /* alumni card hover */
+    .alumni-inline-block { transition: background 0.15s; border-radius: 8px; padding: 6px 4px; }
+    .alumni-inline-block:hover { background: var(--surface); }
+
+    /* placement bar fill animation */
+    .placement-fill { width: 0 !important; transition: width 1s cubic-bezier(.4,0,.2,1) 0.6s; }
+  </style>
+</head>
+<body class="fullscreen">
+  <nav class="kactii-nav">
+    <a href="{{ back_url }}" class="kactii-brand">
+      <div class="kactii-logo">K</div>
+      <span class="kactii-brand-name">Kactii</span>
+    </a>
+
+    <div class="kactii-links">
+      <a href="{{ back_url }}" class="kactii-link">🏠 Home</a>
+      <a href="{{ back_url }}" class="kactii-link active">🎓 Academy</a>
+      <a href="#contact" class="kactii-link">📬 Contact</a>
+    </div>
+
+    <div class="kactii-actions">
+      <button class="theme-toggle" id="themeToggle" onclick="toggleTheme()" title="Toggle theme" aria-label="Toggle theme" style="position:static;"></button>
+      {% if back_url == '/colleges' %}
+      <a href="/user/logout" class="kactii-btn-logout">Logout</a>
+      {% else %}
+      <a href="/admin/logout" class="kactii-btn-logout">Logout</a>
+      {% endif %}
+    </div>
+  </nav>
+
+  <div class="container detail-page">
+
+    <!-- Hero -->
+    <div class="detail-hero anim-hero">
+      <div class="hero-badges">
+        <div class="detail-rank-badge">Internal #{{ college.ranking }}</div>
+        {% if college.nirf_rank %}
+        <div class="detail-rank-badge nirf-badge">🏆 NIRF 2024: #{{ college.nirf_rank }}</div>
+        {% endif %}
+      </div>
+      <h1>{{ college.college_name }}</h1>
+      <p class="detail-place">
+        <span class="place-icon">📍</span> {{ college.location }}
+        <span class="state-pill">{{ college.state }}</span>
+      </p>
+      <div class="hero-links">
+        {% if college.website_link %}
+        <a href="{{ college.website_link }}" target="_blank" class="hero-btn">🌐 Official Website</a>
+        {% endif %}
+        {% if college.linkedin %}
+        <a href="{{ college.linkedin }}" target="_blank" class="hero-btn hero-btn-secondary">💼 LinkedIn</a>
+        {% endif %}
+      </div>
+    </div>
+
+    <!-- Quick stats bar -->
+    <div class="quick-stats anim-stats">
+      <div class="qs-item">
+        <span class="qs-value">{{ college.graduated_students or "—" }}</span>
+        <span class="qs-label">Graduated</span>
+      </div>
+      <div class="qs-divider"></div>
+      <div class="qs-item">
+        <span class="qs-value">{{ college.placed_students or "—" }}</span>
+        <span class="qs-label">Placed</span>
+      </div>
+      <div class="qs-divider"></div>
+      <div class="qs-item">
+        <span class="qs-value {{ 'qs-green' if placement_pct >= 80 else 'qs-yellow' if placement_pct >= 60 else 'qs-red' }}">{{ placement_pct }}%</span>
+        <span class="qs-label">Placement Rate</span>
+      </div>
+      {% if college.students_working_abroad %}
+      <div class="qs-divider"></div>
+      <div class="qs-item">
+        <span class="qs-value">{{ college.students_working_abroad }}</span>
+        <span class="qs-label">Working Abroad</span>
+      </div>
+      {% endif %}
+      <div class="qs-divider"></div>
+      <div class="qs-item">
+        <span class="qs-value">{{ college.state }}</span>
+        <span class="qs-label">State</span>
+      </div>
+      {% if college.nirf_rank %}
+      <div class="qs-divider"></div>
+      <div class="qs-item">
+        <span class="qs-value nirf-qs">🏆 #{{ college.nirf_rank }}</span>
+        <span class="qs-label">NIRF 2024</span>
+      </div>
+      {% endif %}
+    </div>
+
+    <!-- Placement bar -->
+    <div class="placement-section anim-bar">
+      <div class="placement-bar-label">
+        <span>Placement Rate</span>
+        <span class="{{ 'text-green' if placement_pct >= 80 else 'text-yellow' if placement_pct >= 60 else 'text-red' }}">{{ placement_pct }}%</span>
+      </div>
+      <div class="placement-bar">
+        <div class="placement-fill" data-pct="{{ placement_pct }}"></div>
+      </div>
+    </div>
+
+    <!-- Main grid -->
+    <div class="detail-main-grid">
+
+      <!-- Left column -->
+      <div class="detail-col anim-col-l">
+
+        <!-- About -->
+        <div class="detail-card">
+          <h3>🎓 About This College</h3>
+          <p class="about-text">{{ info.about }}</p>
+        </div>
+
+        <!-- Why Choose -->
+        <div class="detail-card">
+          <h3>⭐ Why Choose This College?</h3>
+          <ul class="why-list">
+            {% for point in info.why_choose %}
+            <li>{{ point }}</li>
+            {% endfor %}
+          </ul>
+        </div>
+
+        <!-- Courses -->
+        <div class="detail-card">
+          <h3>📚 Popular Courses Offered</h3>
+          <div class="course-tags">
+            {% for course in info.courses %}
+            <span class="course-tag">{{ course }}</span>
+            {% endfor %}
+          </div>
+        </div>
+
+        <!-- Departments -->
+        {% if college.get('departments') %}
+        <div class="detail-card">
+          <h3>🏛️ Departments</h3>
+          {% for dept in college['departments'] %}
+          <div class="dept-detail-block">
+            <div class="dept-detail-header">
+              <span class="dept-detail-name">{{ dept['name'] }}</span>
+            </div>
+            <div class="dept-detail-meta">
+              {% if dept.get('hod') %}
+              <div class="dept-meta-item">
+                <span class="dept-meta-label">HOD</span>
+                <span class="dept-meta-value">{{ dept['hod'] }}</span>
+              </div>
+              {% endif %}
+              {% if dept.get('students_count') %}
+              <div class="dept-meta-item">
+                <span class="dept-meta-label">Students</span>
+                <span class="dept-meta-value">{{ dept['students_count'] }}</span>
+              </div>
+              {% endif %}
+              {% if dept.get('placement_count_2025') %}
+              <div class="dept-meta-item">
+                <span class="dept-meta-label">2025 Placed</span>
+                <span class="dept-meta-value text-green">{{ dept['placement_count_2025'] }}</span>
+              </div>
+              {% endif %}
+            </div>
+            {% if dept.get('top_placements') %}
+            <div class="dept-tp-label">🏆 Top Placements</div>
+            <div class="dept-tp-list">
+              {% for tp in dept['top_placements'] %}
+              <div class="dept-tp-row">
+                <span class="dept-tp-student">{{ tp['student_name'] }}</span>
+                {% if tp.get('company') %}<span class="dept-tp-company">{{ tp['company'] }}</span>{% endif %}
+                {% if tp.get('package') %}<span class="dept-tp-pkg">{{ tp['package'] }}</span>{% endif %}
+              </div>
+              {% endfor %}
+            </div>
+            {% endif %}
+          </div>
+          {% if not loop.last %}<div class="dept-divider"></div>{% endif %}
+          {% endfor %}
+        </div>
+        {% endif %}
+
+        <!-- Campus Life -->
+        <div class="detail-card">
+          <h3>🏫 Campus Life</h3>
+          <p class="about-text">{{ info.campus_life }}</p>
+        </div>
+
+      </div>
+
+      <!-- Right column -->
+      <div class="detail-col anim-col-r">
+
+        <!-- Placement Details -->
+        <div class="detail-card">
+          <h3>💼 Placement Insights</h3>
+          <div class="stat-row">
+            <span class="stat-label">Avg. Package</span>
+            <span class="stat-value text-green">{{ info.avg_package }}</span>
+          </div>
+          <div class="stat-row">
+            <span class="stat-label">Highest Package</span>
+            <span class="stat-value text-green">{{ info.highest_package }}</span>
+          </div>
+          <div class="stat-row">
+            <span class="stat-label">Placement Rate</span>
+            <span class="stat-value {{ 'text-green' if placement_pct >= 80 else 'text-yellow' if placement_pct >= 60 else 'text-red' }}">{{ placement_pct }}%</span>
+          </div>
+          {% if college.students_working_abroad %}
+          <div class="stat-row">
+            <span class="stat-label">Working Abroad</span>
+            <span class="stat-value">{{ college.students_working_abroad }}</span>
+          </div>
+          {% endif %}
+          <div class="recruiters-label">Top Recruiters</div>
+          <div class="recruiter-tags">
+            {% for r in info.top_recruiters %}
+            <span class="recruiter-tag">{{ r }}</span>
+            {% endfor %}
+          </div>
+        </div>
+
+        <!-- Fees & Admission -->
+        <div class="detail-card">
+          <h3>💰 Fees &amp; Admission</h3>
+          {% if college.nirf_rank %}
+          <div class="stat-row">
+            <span class="stat-label">NIRF 2024 Rank</span>
+            <span class="stat-value nirf-qs">🏆 #{{ college.nirf_rank }}</span>
+          </div>
+          {% endif %}
+          <div class="stat-row">
+            <span class="stat-label">Annual Fees (approx.)</span>
+            <span class="stat-value">{{ info.fees_range }}</span>
+          </div>
+          <div class="stat-row">
+            <span class="stat-label">Entrance Exams</span>
+            <span class="stat-value">{{ info.entrance_exams }}</span>
+          </div>
+          <div class="stat-row">
+            <span class="stat-label">Affiliation</span>
+            <span class="stat-value">{{ info.affiliation }}</span>
+          </div>
+          <div class="stat-row">
+            <span class="stat-label">Approved By</span>
+            <span class="stat-value">{{ info.approved_by }}</span>
+          </div>
+        </div>
+
+        <!-- For 12th Graders -->
+        <div class="detail-card highlight-card">
+          <h3>🎯 For 12th Grade Students</h3>
+          <ul class="tips-list">
+            {% for tip in info.tips_for_students %}
+            <li>{{ tip }}</li>
+            {% endfor %}
+          </ul>
+        </div>
+
+        <!-- Contact -->
+        {% if college.contact_info %}
+        <div class="detail-card">
+          <h3>📬 Contact</h3>
+          <div class="stat-row">
+            <span class="stat-label">Email</span>
+            <span class="stat-value contact-email">{{ college.contact_info }}</span>
+          </div>
+          {% if college.website_link %}
+          <div class="stat-row">
+            <span class="stat-label">Website</span>
+            <a href="{{ college.website_link }}" target="_blank" class="stat-value detail-link">{{ college.website_link }}</a>
+          </div>
+          {% endif %}
+        </div>
+        {% endif %}
+
+        <!-- Notable Alumni — inside right column to fill space -->
+        {% set alumni = college['notable_alumni'] if 'notable_alumni' in college and college['notable_alumni'] else {} %}
+        {% set cats = [
+          ('entrepreneurs',    '🚀', 'Entrepreneurs'),
+          ('researchers',      '🔬', 'Researchers'),
+          ('managers',         '📊', 'Managers'),
+          ('senior_engineers', '⚙️',  'Senior Engineers'),
+        ] %}
+        <div class="detail-card">
+          <h3>🏅 Notable Alumni</h3>
+          {% for key, icon, label in cats %}
+          {% set people = alumni[key] if key in alumni else [] %}
+          <div class="alumni-inline-block">
+            <div class="alumni-inline-header">
+              <span>{{ icon }}</span>
+              <span class="alumni-inline-label">{{ label }}</span>
+            </div>
+            {% if people %}
+            <ul class="alumni-list" style="margin-top:6px;">
+              {% for person in people[:3] %}
+              <li class="alumni-item">
+                <span class="alumni-name">{{ person['name'] }}</span>
+                {% if 'linkedin' in person and person['linkedin'] %}
+                <a href="{{ person['linkedin'] }}" target="_blank" rel="noopener" class="alumni-li-btn">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="14" height="14">
+                    <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                  </svg>
+                  LinkedIn
+                </a>
+                {% endif %}
+              </li>
+              {% endfor %}
+            </ul>
+            {% else %}
+            <p class="alumni-empty">Not added yet</p>
+            {% endif %}
+          </div>
+          {% if not loop.last %}<div class="dept-divider"></div>{% endif %}
+          {% endfor %}
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+  <script src="/static/js/theme.js"></script>
+  <script>
+    // trigger placement bar after paint so CSS transition fires
+    window.addEventListener('load', () => {
+      document.querySelectorAll('.placement-fill[data-pct]').forEach(el => {
+        requestAnimationFrame(() => {
+          el.style.width = el.dataset.pct + '%';
+        });
+      });
+    });
+  </script>
+</body>
+</html>

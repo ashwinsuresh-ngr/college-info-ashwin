@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Users — CollegeDB Admin</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/css/admin.css">
+</head>
+<body>
+  <button class="theme-toggle" id="themeToggle" onclick="toggleTheme()" title="Toggle theme" aria-label="Toggle theme"></button>
+
+  <div class="admin-layout">
+    <aside class="sidebar">
+      <div class="logo">🎓 CollegeDB</div>
+      <h2>Menu</h2>
+      <a href="/admin">📊 Dashboard</a>
+      <a href="/" target="_blank">🌐 Public Site</a>
+      <a href="/admin/users" class="active">👥 Users</a>
+      <div class="spacer"></div>
+      <a href="/admin/logout" class="logout">⎋ Logout</a>
+    </aside>
+
+    <main class="main">
+      <div class="page-title">Users</div>
+
+      <div class="stats-grid" style="margin-bottom:28px">
+        <div class="stat-card">
+          <div class="label">Total Users</div>
+          <div class="value">{{ total }}</div>
+        </div>
+        <div class="stat-card">
+          <div class="label">Admins</div>
+          <div class="value">{{ admin_count }}</div>
+        </div>
+        <div class="stat-card">
+          <div class="label">Regular Users</div>
+          <div class="value">{{ total - admin_count }}</div>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Username</th>
+              <th>Name</th>
+              <th>Email</th>
+              <th>Phone</th>
+              <th>Role</th>
+              <th>Favorites</th>
+            </tr>
+          </thead>
+          <tbody>
+            {% for u in users %}
+            <tr>
+              <td>{{ u.username }}</td>
+              <td>{{ u.name or "—" }}</td>
+              <td>{{ u.email or "—" }}</td>
+              <td>{{ u.phone or "—" }}</td>
+              <td>
+                <span class="state-badge {% if u.role == 'admin' %}state-tg{% else %}state-tn{% endif %}">
+                  {{ u.role }}
+                </span>
+              </td>
+              <td>{{ u.favorites | length }}</td>
+            </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+
+    </main>
+  </div>
+
+  <script src="/static/js/theme.js"></script>
+</body>
+</html>

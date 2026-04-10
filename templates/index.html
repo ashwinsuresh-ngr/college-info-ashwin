@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Engineering Colleges — India</title>
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-NS5XD2S78N"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-NS5XD2S78N');
+  </script>
+  <link rel="icon" type="image/x-icon" href="/static/images/favicon.ico">
+  <link rel="stylesheet" href="/static/css/main.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    .college-rows { display: flex; flex-direction: column; gap: 0; }
+
+    .crow {
+      display: grid;
+      grid-template-columns: 56px 1fr auto;
+      align-items: center;
+      gap: 0 20px;
+      padding: 14px 20px;
+      border-bottom: 1px solid var(--border);
+      text-decoration: none;
+      color: inherit;
+      opacity: 0;
+      transform: translateX(-20px);
+      animation: slideIn 0.35s ease forwards;
+      transition: background 0.18s;
+    }
+    .crow:first-child { border-top: 1px solid var(--border); border-radius: 10px 10px 0 0; }
+    .crow:last-child  { border-radius: 0 0 10px 10px; }
+    .crow:hover { background: var(--surface-alt); }
+    .crow:hover .crow-name { color: var(--accent); }
+    .crow:hover .crow-arrow { opacity: 1; transform: translateX(4px); }
+
+    .crow:nth-child(1)  { animation-delay: .03s }
+    .crow:nth-child(2)  { animation-delay: .06s }
+    .crow:nth-child(3)  { animation-delay: .09s }
+    .crow:nth-child(4)  { animation-delay: .12s }
+    .crow:nth-child(5)  { animation-delay: .15s }
+    .crow:nth-child(6)  { animation-delay: .18s }
+    .crow:nth-child(7)  { animation-delay: .21s }
+    .crow:nth-child(8)  { animation-delay: .24s }
+    .crow:nth-child(9)  { animation-delay: .27s }
+    .crow:nth-child(10) { animation-delay: .30s }
+    .crow:nth-child(11) { animation-delay: .33s }
+    .crow:nth-child(12) { animation-delay: .36s }
+    .crow:nth-child(13) { animation-delay: .39s }
+    .crow:nth-child(14) { animation-delay: .42s }
+    .crow:nth-child(15) { animation-delay: .45s }
+    .crow:nth-child(16) { animation-delay: .48s }
+    .crow:nth-child(17) { animation-delay: .51s }
+    .crow:nth-child(18) { animation-delay: .54s }
+    .crow:nth-child(19) { animation-delay: .57s }
+    .crow:nth-child(20) { animation-delay: .60s }
+
+    @keyframes slideIn {
+      to { opacity: 1; transform: translateX(0); }
+    }
+
+    .crow-rank {
+      font-size: 18px; font-weight: 800; color: var(--accent);
+      text-align: center; line-height: 1;
+    }
+    .crow-info { min-width: 0; }
+    .crow-name {
+      font-size: 14px; font-weight: 600; color: var(--text);
+      white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+      margin-bottom: 4px; transition: color 0.18s;
+    }
+    .crow-meta { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .crow-loc  { font-size: 12px; color: var(--text-muted); }
+    .crow-state {
+      font-size: 11px; font-weight: 600; padding: 1px 8px; border-radius: 4px;
+    }
+    .s-tn { background: rgba(52,211,153,0.12); color: #34d399; }
+    .s-tg { background: rgba(96,165,250,0.12);  color: #60a5fa; }
+    .s-ka { background: rgba(167,139,250,0.12); color: #a78bfa; }
+    .crow-nirf {
+      font-size: 11px; font-weight: 600;
+      background: rgba(234,179,8,0.12); color: #ca8a04;
+      padding: 1px 8px; border-radius: 4px;
+    }
+    body.dark .crow-nirf { color: #fbbf24; }
+
+    .crow-right {
+      display: flex; align-items: center; gap: 20px; flex-shrink: 0;
+    }
+    .crow-stats { display: flex; gap: 20px; }
+    .crow-stat  { text-align: right; }
+    .crow-stat-val { font-size: 13px; font-weight: 700; color: var(--text); display: block; }
+    .crow-stat-lbl { font-size: 10px; color: var(--text-muted); text-transform: uppercase; letter-spacing: .04em; }
+    .crow-arrow {
+      font-size: 16px; color: var(--accent); opacity: 0;
+      transition: opacity 0.18s, transform 0.18s;
+    }
+
+    .page-header-anim {
+      opacity: 0; animation: fadeDown 0.4s ease 0.05s forwards;
+    }
+    @keyframes fadeDown {
+      from { opacity: 0; transform: translateY(-12px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (max-width: 640px) {
+      .crow { grid-template-columns: 40px 1fr auto; }
+      .crow-stats { display: none; }
+    }
+  </style>
+</head>
+<body class="fullscreen">
+  <nav class="kactii-nav">
+    <a href="/" class="kactii-brand">
+      <div class="kactii-logo">K</div>
+      <span class="kactii-brand-name">Kactii</span>
+    </a>
+
+    <div class="kactii-links">
+      <a href="/" class="kactii-link active">🏠 Home</a>
+      <a href="/" class="kactii-link">🎓 Academy</a>
+      <a href="/admin" class="kactii-link">⚙ Admin</a>
+      <a href="#contact" class="kactii-link">📬 Contact</a>
+    </div>
+
+    <div class="kactii-actions">
+      <button class="theme-toggle" id="themeToggle" onclick="toggleTheme()" title="Toggle theme" aria-label="Toggle theme" style="position:static;"></button>
+      <a href="/admin/logout" class="kactii-btn-logout">Logout</a>
+    </div>
+  </nav>
+
+  <div class="container">
+    <div class="page-header-anim">
+      <h1>🎓 Engineering Colleges</h1>
+      <p class="subtitle">Top colleges from Tamil Nadu, Telangana and Karnataka</p>
+      <form method="get" action="/" class="filter-form">
+        <div class="filter-row">
+          <input type="text" name="search" placeholder="Search college..." value="{{ search }}" class="filter-input">
+          <select name="state" class="filter-input">
+            <option value="">All States</option>
+            {% for s in states %}
+            <option value="{{ s }}" {% if s == selected_state %}selected{% endif %}>{{ s }}</option>
+            {% endfor %}
+          </select>
+          <button type="submit" class="filter-btn">Filter</button>
+          {% if search or selected_state %}
+          <a href="/" class="filter-clear">Clear</a>
+          {% endif %}
+        </div>
+      </form>
+    </div>
+
+    {% if colleges %}
+    <div class="college-rows">
+      {% for college in colleges %}
+      {% set sc = 's-tn' if college.state == 'Tamil Nadu' else 's-tg' if college.state == 'Telangana' else 's-ka' %}
+      <a href="/college/{{ college.ranking }}" class="crow">
+        <div class="crow-rank">#{{ college.ranking }}</div>
+        <div class="crow-info">
+          <div class="crow-name">{{ college.college_name }}</div>
+          <div class="crow-meta">
+            <span class="crow-loc">📍 {{ college.location }}</span>
+            <span class="crow-state {{ sc }}">{{ college.state }}</span>
+            {% if college.nirf_rank %}
+            <span class="crow-nirf">🏆 NIRF #{{ college.nirf_rank }}</span>
+            {% endif %}
+          </div>
+        </div>
+        <div class="crow-right">
+          <div class="crow-stats">
+            <div class="crow-stat">
+              <span class="crow-stat-val">{{ college.graduated_students or "—" }}</span>
+              <span class="crow-stat-lbl">Graduated</span>
+            </div>
+            <div class="crow-stat">
+              <span class="crow-stat-val">{{ college.placed_students or "—" }}</span>
+              <span class="crow-stat-lbl">Placed</span>
+            </div>
+            {% if college.students_working_abroad %}
+            <div class="crow-stat">
+              <span class="crow-stat-val">{{ college.students_working_abroad }}</span>
+              <span class="crow-stat-lbl">Abroad</span>
+            </div>
+            {% endif %}
+          </div>
+          <span class="crow-arrow">→</span>
+        </div>
+      </a>
+      {% endfor %}
+    </div>
+    {% else %}
+    <p class="no-results">No colleges found.</p>
+    {% endif %}
+
+    {% if total_pages > 1 %}
+    <div class="pagination" style="margin-top:20px;">
+      {% if page > 1 %}
+      <a href="/?page={{ page - 1 }}&state={{ selected_state }}&search={{ search }}" class="page-btn">← Prev</a>
+      {% endif %}
+      <span class="page-info">Page {{ page }} of {{ total_pages }} — {{ total }} colleges</span>
+      {% if page < total_pages %}
+      <a href="/?page={{ page + 1 }}&state={{ selected_state }}&search={{ search }}" class="page-btn">Next →</a>
+      {% endif %}
+    </div>
+    {% endif %}
+  </div>
+
+  <script src="/static/js/theme.js"></script>
+</body>
+</html>

@@ -1,0 +1,409 @@
+[
+  {
+    "college_name": "Indian Institute of Technology Madras",
+    "place": "Chennai, Tamil Nadu",
+    "courses": ["CSE", "EEE", "MECH", "CIVIL", "AI"],
+    "ranking": 1,
+    "graduated": 1200,
+    "placed": 1150
+  },
+  {
+    "college_name": "NIT Tiruchirappalli",
+    "place": "Tiruchirappalli, Tamil Nadu",
+    "courses": ["CSE", "ECE", "EEE", "MECH"],
+    "ranking": 2,
+    "graduated": 1100,
+    "placed": 1050
+  },
+  {
+    "college_name": "Anna University (CEG Campus)",
+    "place": "Chennai, Tamil Nadu",
+    "courses": ["CSE", "ECE", "IT", "EEE"],
+    "ranking": 3,
+    "graduated": 1500,
+    "placed": 1350
+  },
+  {
+    "college_name": "VIT Vellore",
+    "place": "Vellore, Tamil Nadu",
+    "courses": ["CSE", "AI", "IT", "ECE"],
+    "ranking": 4,
+    "graduated": 5000,
+    "placed": 4500
+  },
+  {
+    "college_name": "SRM Institute of Science and Technology",
+    "place": "Chennai, Tamil Nadu",
+    "courses": ["CSE", "ECE", "IT", "AI"],
+    "ranking": 5,
+    "graduated": 6000,
+    "placed": 5200
+  },
+  {
+    "college_name": "PSG College of Technology",
+    "place": "Coimbatore, Tamil Nadu",
+    "courses": ["CSE", "EEE", "MECH"],
+    "ranking": 6,
+    "graduated": 1300,
+    "placed": 1200
+  },
+  {
+    "college_name": "SSN College of Engineering",
+    "place": "Chennai, Tamil Nadu",
+    "courses": ["CSE", "IT", "ECE"],
+    "ranking": 7,
+    "graduated": 1200,
+    "placed": 1100
+  },
+  {
+    "college_name": "Amrita Vishwa Vidyapeetham",
+    "place": "Coimbatore, Tamil Nadu",
+    "courses": ["CSE", "AI", "ECE"],
+    "ranking": 8,
+    "graduated": 1400,
+    "placed": 1300
+  },
+  {
+    "college_name": "SASTRA University",
+    "place": "Thanjavur, Tamil Nadu",
+    "courses": ["CSE", "EEE", "MECH"],
+    "ranking": 9,
+    "graduated": 1800,
+    "placed": 1600
+  },
+  {
+    "college_name": "Thiagarajar College of Engineering",
+    "place": "Madurai, Tamil Nadu",
+    "courses": ["CSE", "ECE", "IT"],
+    "ranking": 10,
+    "graduated": 1100,
+    "placed": 1000
+  },
+
+  {
+    "college_name": "Government College of Technology",
+    "place": "Coimbatore, Tamil Nadu",
+    "courses": ["CSE", "EEE", "MECH"],
+    "ranking": 11,
+    "graduated": 1000,
+    "placed": 900
+  },
+  {
+    "college_name": "Coimbatore Institute of Technology",
+    "place": "Coimbatore, Tamil Nadu",
+    "courses": ["CSE", "ECE"],
+    "ranking": 12,
+    "graduated": 950,
+    "placed": 870
+  },
+  {
+    "college_name": "Kumaraguru College of Technology",
+    "place": "Coimbatore, Tamil Nadu",
+    "courses": ["CSE", "IT", "ECE"],
+    "ranking": 13,
+    "graduated": 1100,
+    "placed": 980
+  },
+  {
+    "college_name": "Kongu Engineering College",
+    "place": "Erode, Tamil Nadu",
+    "courses": ["CSE", "ECE", "EEE"],
+    "ranking": 14,
+    "graduated": 1500,
+    "placed": 1300
+  },
+  {
+    "college_name": "Sri Sivasubramaniya Nadar College",
+    "place": "Chennai, Tamil Nadu",
+    "courses": ["CSE", "IT", "ECE"],
+    "ranking": 15,
+    "graduated": 1200,
+    "placed": 1100
+  },
+  {
+    "college_name": "Vel Tech University",
+    "place": "Chennai, Tamil Nadu",
+    "courses": ["CSE", "AI", "ECE"],
+    "ranking": 16,
+    "graduated": 2000,
+    "placed": 1700
+  },
+  {
+    "college_name": "Sathyabama Institute of Science and Technology",
+    "place": "Chennai, Tamil Nadu",
+    "courses": ["CSE", "IT", "ECE"],
+    "ranking": 17,
+    "graduated": 2500,
+    "placed": 2100
+  },
+  {
+    "college_name": "Hindustan Institute of Technology",
+    "place": "Chennai, Tamil Nadu",
+    "courses": ["CSE", "ECE"],
+    "ranking": 18,
+    "graduated": 1800,
+    "placed": 1500
+  },
+  {
+    "college_name": "Karunya Institute of Technology",
+    "place": "Coimbatore, Tamil Nadu",
+    "courses": ["CSE", "IT"],
+    "ranking": 19,
+    "graduated": 1600,
+    "placed": 1400
+  },
+  {
+    "college_name": "Rajalakshmi Engineering College",
+    "place": "Chennai, Tamil Nadu",
+    "courses": ["CSE", "IT", "ECE"],
+    "ranking": 20,
+    "graduated": 1400,
+    "placed": 1200
+  },
+
+  {
+    "college_name": "RMK Engineering College",
+    "place": "Chennai, Tamil Nadu",
+    "courses": ["CSE", "ECE"],
+    "ranking": 21,
+    "graduated": 1300,
+    "placed": 1150
+  },
+  {
+    "college_name": "Panimalar Engineering College",
+    "place": "Chennai, Tamil Nadu",
+    "courses": ["CSE", "IT"],
+    "ranking": 22,
+    "graduated": 1500,
+    "placed": 1300
+  },
+  {
+    "college_name": "Sri Krishna College of Engineering",
+    "place": "Coimbatore, Tamil Nadu",
+    "courses": ["CSE", "ECE"],
+    "ranking": 23,
+    "graduated": 1200,
+    "placed": 1000
+  },
+  {
+    "college_name": "Bannari Amman Institute of Technology",
+    "place": "Erode, Tamil Nadu",
+    "courses": ["CSE", "IT"],
+    "ranking": 24,
+    "graduated": 1400,
+    "placed": 1200
+  },
+  {
+    "college_name": "Sri Ramakrishna Engineering College",
+    "place": "Coimbatore, Tamil Nadu",
+    "courses": ["CSE", "ECE"],
+    "ranking": 25,
+    "graduated": 1100,
+    "placed": 950
+  },
+
+  {
+    "college_name": "Dr. Mahalingam College of Engineering",
+    "place": "Coimbatore, Tamil Nadu",
+    "courses": ["CSE", "IT"],
+    "ranking": 26,
+    "graduated": 1000,
+    "placed": 850
+  },
+  {
+    "college_name": "SNS College of Technology",
+    "place": "Coimbatore, Tamil Nadu",
+    "courses": ["CSE", "AI"],
+    "ranking": 27,
+    "graduated": 900,
+    "placed": 800
+  },
+  {
+    "college_name": "KPR Institute of Engineering and Technology",
+    "place": "Coimbatore, Tamil Nadu",
+    "courses": ["CSE", "IT"],
+    "ranking": 28,
+    "graduated": 950,
+    "placed": 820
+  },
+  {
+    "college_name": "PSNA College of Engineering",
+    "place": "Dindigul, Tamil Nadu",
+    "courses": ["CSE", "ECE"],
+    "ranking": 29,
+    "graduated": 1000,
+    "placed": 850
+  },
+  {
+    "college_name": "St. Joseph’s College of Engineering",
+    "place": "Chennai, Tamil Nadu",
+    "courses": ["CSE", "IT", "ECE"],
+    "ranking": 30,
+    "graduated": 1500,
+    "placed": 1300
+  },
+
+  {
+    "college_name": "Jeppiaar Engineering College",
+    "place": "Chennai, Tamil Nadu",
+    "courses": ["CSE", "IT"],
+    "ranking": 31,
+    "graduated": 1600,
+    "placed": 1350
+  },
+  {
+    "college_name": "Saveetha Engineering College",
+    "place": "Chennai, Tamil Nadu",
+    "courses": ["CSE", "AI"],
+    "ranking": 32,
+    "graduated": 1200,
+    "placed": 1000
+  },
+  {
+    "college_name": "Easwari Engineering College",
+    "place": "Chennai, Tamil Nadu",
+    "courses": ["CSE", "ECE"],
+    "ranking": 33,
+    "graduated": 1100,
+    "placed": 900
+  },
+  {
+    "college_name": "Velammal Engineering College",
+    "place": "Chennai, Tamil Nadu",
+    "courses": ["CSE", "IT"],
+    "ranking": 34,
+    "graduated": 1400,
+    "placed": 1200
+  },
+  {
+    "college_name": "Dhanalakshmi Srinivasan Engineering College",
+    "place": "Perambalur, Tamil Nadu",
+    "courses": ["CSE", "ECE"],
+    "ranking": 35,
+    "graduated": 1300,
+    "placed": 1050
+  },
+
+  {
+    "college_name": "Adhiyamaan College of Engineering",
+    "place": "Hosur, Tamil Nadu",
+    "courses": ["CSE", "IT"],
+    "ranking": 36,
+    "graduated": 900,
+    "placed": 750
+  },
+  {
+    "college_name": "Mepco Schlenk Engineering College",
+    "place": "Sivakasi, Tamil Nadu",
+    "courses": ["CSE", "ECE"],
+    "ranking": 37,
+    "graduated": 800,
+    "placed": 700
+  },
+  {
+    "college_name": "National Engineering College",
+    "place": "Kovilpatti, Tamil Nadu",
+    "courses": ["CSE", "IT"],
+    "ranking": 38,
+    "graduated": 850,
+    "placed": 720
+  },
+  {
+    "college_name": "Francis Xavier Engineering College",
+    "place": "Tirunelveli, Tamil Nadu",
+    "courses": ["CSE", "ECE"],
+    "ranking": 39,
+    "graduated": 900,
+    "placed": 750
+  },
+  {
+    "college_name": "RMD Engineering College",
+    "place": "Chennai, Tamil Nadu",
+    "courses": ["CSE", "IT"],
+    "ranking": 40,
+    "graduated": 1000,
+    "placed": 850
+  },
+
+  {
+    "college_name": "Prince Shri Venkateshwara Engineering College",
+    "place": "Chennai, Tamil Nadu",
+    "courses": ["CSE", "ECE"],
+    "ranking": 41,
+    "graduated": 900,
+    "placed": 780
+  },
+  {
+    "college_name": "Jerusalem College of Engineering",
+    "place": "Chennai, Tamil Nadu",
+    "courses": ["CSE", "IT"],
+    "ranking": 42,
+    "graduated": 950,
+    "placed": 800
+  },
+  {
+    "college_name": "Aalim Muhammed Salegh College of Engineering",
+    "place": "Chennai, Tamil Nadu",
+    "courses": ["CSE", "ECE"],
+    "ranking": 43,
+    "graduated": 850,
+    "placed": 700
+  },
+  {
+    "college_name": "RVS College of Engineering",
+    "place": "Coimbatore, Tamil Nadu",
+    "courses": ["CSE", "IT"],
+    "ranking": 44,
+    "graduated": 900,
+    "placed": 750
+  },
+  {
+    "college_name": "Paavai Engineering College",
+    "place": "Namakkal, Tamil Nadu",
+    "courses": ["CSE", "ECE"],
+    "ranking": 45,
+    "graduated": 850,
+    "placed": 700
+  },
+
+  {
+    "college_name": "Excel Engineering College",
+    "place": "Namakkal, Tamil Nadu",
+    "courses": ["CSE", "IT"],
+    "ranking": 46,
+    "graduated": 800,
+    "placed": 650
+  },
+  {
+    "college_name": "AVS Engineering College",
+    "place": "Salem, Tamil Nadu",
+    "courses": ["CSE", "ECE"],
+    "ranking": 47,
+    "graduated": 750,
+    "placed": 600
+  },
+  {
+    "college_name": "Mahendra Engineering College",
+    "place": "Namakkal, Tamil Nadu",
+    "courses": ["CSE", "IT"],
+    "ranking": 48,
+    "graduated": 900,
+    "placed": 720
+  },
+  {
+    "college_name": "Nandha Engineering College",
+    "place": "Erode, Tamil Nadu",
+    "courses": ["CSE", "ECE"],
+    "ranking": 49,
+    "graduated": 950,
+    "placed": 780
+  },
+  {
+    "college_name": "Sri Shakthi Institute of Engineering",
+    "place": "Coimbatore, Tamil Nadu",
+    "courses": ["CSE", "IT"],
+    "ranking": 50,
+    "graduated": 1000,
+    "placed": 850
+  }
+]

@@ -1,0 +1,148 @@
+state,ranking,college_name,location,contact_info,linkedin,website_link,graduated_students,placed_students,students_working_abroad
+Tamil Nadu,1,NIT Tiruchirappalli,Tiruchirappalli,info@nitt.edu,https://www.linkedin.com/school/national-institute-of-technology-trichy/,https://www.nitt.edu,1100,1050,
+Tamil Nadu,2,Anna University CEG,Chennai,info@annauniv.edu,https://www.linkedin.com/school/anna-university/,https://ceg.annauniv.edu,1500,1350,
+Tamil Nadu,3,PSG College of Technology,Coimbatore,principal@psgtech.edu,https://www.linkedin.com/school/psg-college-of-technology/,https://www.psgtech.edu,1300,1200,
+Tamil Nadu,4,SSN College of Engineering,Chennai,info@ssn.edu.in,https://www.linkedin.com/school/ssn-institutions/,https://www.ssn.edu.in,1200,1100,
+Tamil Nadu,5,Amrita Vishwa Vidyapeetham,Coimbatore,info@amrita.edu,https://www.linkedin.com/school/amrita-vishwa-vidyapeetham/,https://www.amrita.edu,1400,1300,
+Tamil Nadu,6,SASTRA University,Thanjavur,info@sastra.edu,https://www.linkedin.com/school/sastra-university/,https://www.sastra.edu,1800,1600,
+Tamil Nadu,7,Thiagarajar College of Engineering,Madurai,info@tce.edu,https://www.linkedin.com/school/thiagarajar-college-of-engineering/,https://www.tce.edu,1100,1000,
+Tamil Nadu,8,Government College of Technology,Coimbatore,info@gct.ac.in,https://www.linkedin.com/school/government-college-of-technology-coimbatore/,https://gct.ac.in,1000,900,
+Tamil Nadu,9,Coimbatore Institute of Technology,Coimbatore,info@cit.edu.in,https://www.linkedin.com/school/coimbatore-institute-of-technology/,https://www.cit.edu.in,950,870,
+Tamil Nadu,10,Kumaraguru College of Technology,Coimbatore,info@kct.ac.in,https://www.linkedin.com/school/kumaraguru-college-of-technology/,https://www.kct.ac.in,1100,980,
+Tamil Nadu,11,Rajalakshmi Engineering College,Tamil Nadu,info@rajalakshmi.edu,https://www.linkedin.com/school/rajalakshmi-engineering-college/,https://www.rajalakshmi.edu,900,750,
+Tamil Nadu,12,Sri Sivasubramaniya Nadar College,Tamil Nadu,info@sri.edu,https://www.linkedin.com/school/sri-sivasubramaniya-nadar-college-of-engineering/?originalSubdomain=in,https://www.sri.edu,910,759,
+Tamil Nadu,13,Vel Tech University,Tamil Nadu,info@vel.edu,https://www.linkedin.com/school/vel-tech-technical-university/,https://www.vel.edu,920,768,
+Tamil Nadu,14,Sathyabama Institute,Tamil Nadu,info@sathyabama.edu,https://www.linkedin.com/groups/3974774/,https://www.sathyabama.edu,930,777,
+Tamil Nadu,15,Hindustan Institute of Technology,Tamil Nadu,info@hindustan.edu,https://www.linkedin.com/school/hindustan-university/,https://www.hindustan.edu,940,786,
+Tamil Nadu,16,Karunya Institute,Tamil Nadu,info@karunya.edu,https://www.linkedin.com/groups/2841289/,https://www.karunya.edu,950,795,
+Tamil Nadu,17,Bannari Amman Institute,Tamil Nadu,info@bannari.edu,https://www.linkedin.com/school/bitsathyindia/,https://www.bannari.edu,960,804,
+Tamil Nadu,18,Sri Krishna College of Engineering,Tamil Nadu,info@sri.edu,https://www.linkedin.com/school/skcet/,https://www.sri.edu,970,813,
+Tamil Nadu,19,Mepco Schlenk Engineering College,Tamil Nadu,info@mepco.edu,https://www.linkedin.com/school/mepco-schlenk-engineering-college/,https://www.mepco.edu,980,822,
+Tamil Nadu,20,St Joseph College of Engineering,Tamil Nadu,info@st.edu,https://www.linkedin.com/groups/3412603/,https://www.st.edu,990,831,
+Tamil Nadu,21,Jeppiaar Engineering College,Tamil Nadu,info@jeppiaar.edu,https://www.linkedin.com/school/jeppiaarengineeringcollege/?originalSubdomain=in,https://www.jeppiaar.edu,1000,840,
+Tamil Nadu,22,Velammal Engineering College,Tamil Nadu,info@velammal.edu,https://www.linkedin.com/school/velammal-engineering-college/,https://www.velammal.edu,1010,849,
+Tamil Nadu,23,Easwari Engineering College,Tamil Nadu,info@easwari.edu,https://www.linkedin.com/school/easwari-engineering-college/,https://www.easwari.edu,1020,858,
+Tamil Nadu,24,RMK Engineering College,Tamil Nadu,info@rmk.edu,https://www.linkedin.com/school/rmk-engineering-college/,https://www.rmk.edu,1030,867,
+Tamil Nadu,25,RMD Engineering College,Tamil Nadu,info@rmd.edu,https://www.linkedin.com/school/rmd-engineering-college/,https://www.rmd.edu,1040,876,
+Tamil Nadu,26,KPR Institute of Engineering,Tamil Nadu,info@kpr.edu,https://www.linkedin.com/school/kpr-institute-of-engineering-and-technology/,https://www.kpr.edu,1050,885,
+Tamil Nadu,27,SNS College of Technology,Tamil Nadu,info@sns.edu,https://www.linkedin.com/school/sns-college-of-technology/,https://www.sns.edu,1060,894,
+Tamil Nadu,28,PSNA College of Engineering,Tamil Nadu,info@psna.edu,https://www.linkedin.com/school/psna-college-of-engineering-and-technology/,https://www.psna.edu,1070,903,
+Tamil Nadu,29,Adhiyamaan College,Tamil Nadu,info@adhiyamaan.edu,https://www.linkedin.com/school/adhiyamaan-college-of-engineering/,https://www.adhiyamaan.edu,1080,912,
+Tamil Nadu,30,National Engineering College,Tamil Nadu,info@national.edu,https://www.linkedin.com/school/national-engineering-college/,https://www.national.edu,1090,921,
+Tamil Nadu,31,Francis Xavier Engineering College,Tamil Nadu,info@francis.edu,https://www.linkedin.com/school/francis-xavier-engineering-college/,https://www.francis.edu,1100,930,
+Tamil Nadu,32,Mahendra Engineering College,Tamil Nadu,info@mahendra.edu,https://www.linkedin.com/school/mahendra-engineering-college/,https://www.mahendra.edu,1110,939,
+Tamil Nadu,33,Nandha Engineering College,Tamil Nadu,info@nandha.edu,https://www.linkedin.com/school/nandha-engineering-college/,https://www.nandha.edu,1120,948,
+Tamil Nadu,34,Paavai Engineering College,Tamil Nadu,info@paavai.edu,https://www.linkedin.com/school/paavai-engineering-college/,https://www.paavai.edu,1130,957,
+Tamil Nadu,35,Excel Engineering College,Tamil Nadu,info@excel.edu,https://www.linkedin.com/company/excel-engg/?originalSubdomain=in,https://www.excel.edu,1140,966,
+Tamil Nadu,36,AVS Engineering College,Tamil Nadu,info@avs.edu,https://www.linkedin.com/school/avs-engineering-college/,https://www.avs.edu,1150,975,
+Tamil Nadu,37,Sri Shakthi Institute,Tamil Nadu,info@sri.edu,https://www.linkedin.com/school/sri-shakthi-institute-of-engineering-and-technology/,https://www.sri.edu,1160,984,
+Tamil Nadu,38,Jerusalem Engineering College,Tamil Nadu,info@jerusalem.edu,https://www.linkedin.com/school/jerusalem-college-of-engineering/,https://www.jerusalem.edu,1170,993,
+Tamil Nadu,39,Prince Shri Venkateshwara,Tamil Nadu,info@prince.edu,https://www.linkedin.com/school/psv-engineering-college/,https://www.prince.edu,1180,1002,
+Tamil Nadu,40,Aalim Muhammed Salegh,Tamil Nadu,info@aalim.edu,https://www.linkedin.com/school/aalim-muhammed-salegh-college-of-engineering/,https://www.aalim.edu,1190,1011,
+Tamil Nadu,41,RVS College of Engineering,Tamil Nadu,info@rvs.edu,https://www.linkedin.com/school/rvs-college-of-engineering/,https://www.rvs.edu,1200,1020,
+Tamil Nadu,42,Dhanalakshmi Srinivasan,Tamil Nadu,info@dhanalakshmi.edu,https://www.linkedin.com/school/dhanalakshmi-srinivasan-engineering-college/,https://www.dhanalakshmi.edu,1210,1029,
+Tamil Nadu,43,Panimalar Engineering College,Tamil Nadu,info@panimalar.edu,https://www.linkedin.com/school/panimalar-engineering-college/,https://www.panimalar.edu,1220,1038,
+Tamil Nadu,44,Saveetha Engineering College,Tamil Nadu,info@saveetha.edu,https://www.linkedin.com/school/saveetha-engineering-college/,https://www.saveetha.edu,1230,1047,
+Tamil Nadu,45,SRM Ramapuram,Tamil Nadu,info@srm.edu,https://www.linkedin.com/school/srm-institute-of-science-and-technology/,https://www.srm.edu,1240,1056,
+Tamil Nadu,46,VIT Chennai,Tamil Nadu,info@vit.edu,https://www.linkedin.com/school/vellore-institute-of-technology/,https://www.vit.edu,1250,1065,
+Tamil Nadu,47,Dr Mahalingam College,Tamil Nadu,info@dr.edu,https://www.linkedin.com/school/dr-mahalingam-college-of-engineering-and-technology/,https://www.dr.edu,1260,1074,
+Tamil Nadu,48,Sri Ramakrishna Engineering,Tamil Nadu,info@sri.edu,https://www.linkedin.com/school/sri-ramakrishna-engineering-college/,https://www.sri.edu,1270,1083,
+Tamil Nadu,49,Kongu Engineering College,Tamil Nadu,info@kongu.edu,https://www.linkedin.com/school/kongu-engineering-college/,https://www.kongu.edu,1280,1092,
+Tamil Nadu,50,KPR Institute,Tamil Nadu,info@kpr.edu,https://www.linkedin.com/school/kpr-institute-of-engineering-and-technology/,https://www.kpr.edu,1290,1101,
+Telangana,51,JNTUH College of Engineering Hyderabad (JNTUHCEH),Kukatpally Hyderabad,principal@jntuhceh.ac.in,https://in.linkedin.com/school/jntuh-college-of-engineering-hyderabad/,https://www.jntuhceh.ac.in,4500,2100,165
+Telangana,52,UCE – Osmania University College of Engineering,Amberpet Hyderabad,principal@osmania.ac.in,https://www.linkedin.com/school/osmania-university/,https://www.uceou.edu/,4000,1750,145
+Telangana,53,BITS Pilani – Hyderabad Campus,Jawahar Nagar Hyderabad,admissions@hyderabad.bits-pilani.ac.in,https://www.linkedin.com/school/bits-pilani-hyderabad-campus/,https://www.bits-pilani.ac.in/hyderabad,3800,1950,480
+Telangana,54,CBIT – Chaitanya Bharathi Institute of Technology,Gandipet Hyderabad,principal@cbit.ac.in,https://www.linkedin.com/school/chaitanya-bharathi-institute-of-technology/,https://www.cbit.ac.in,5500,930,130
+Telangana,55,VNR VJIET – Vallurupalli Nageswara Rao Vignana Jyothi Institute,Bachupally Hyderabad,principal@vnrvjiet.in,https://www.linkedin.com/school/vnrvjiethyd/,https://vnrvjiet.ac.in/,5800,2100,125
+Telangana,56,Vasavi College of Engineering,Ibrahimbagh Hyderabad,principal@vasaviengg.ac.in,https://www.linkedin.com/company/vasavicollegeofengineering,http://www.vce.ac.in/,4500,1850,108
+Telangana,57,GRIET – Gokaraju Rangaraju Institute of Engineering and Technology,Bachupally Hyderabad,griet@griet.ac.in,https://in.linkedin.com/school/gokarajurangarajuinstituteofengineeringandtechnology/,https://www.griet.ac.in,7000,2500,118
+Telangana,58,Mahindra University,Bahadurpally Hyderabad,admissions@mahindrauniversity.edu.in,https://in.linkedin.com/school/mahindra-unversity/,https://www.mahindrauniversity.edu.in,2500,850,95
+Telangana,59,Anurag University,Ghatkesar Hyderabad,info@anurag.edu.in,https://in.linkedin.com/company/anuraguniversity,https://www.anurag.edu.in,6000,2000,92
+Telangana,60,IARE – Institute of Aeronautical Engineering,Dundigal Hyderabad,principal@iare.ac.in,https://www.linkedin.com/school/institute-of-aeronautical-engineering/?originalSubdomain=in,https://www.iare.ac.in,6500,2100,82
+Telangana,61,CVR College of Engineering,Vastunagar Hyderabad,principal@cvr.ac.in,https://www.linkedin.com/school/cvrcoe/?originalSubdomain=in,https://www.cvr.ac.in,5000,1700,78
+Telangana,62,MGIT – Mahatma Gandhi Institute of Technology,Gandipet Hyderabad,principal@mgit.ac.in,https://in.linkedin.com/school/mgit-college/,https://www.mgit.ac.in,5500,1850,74
+Telangana,63,BVRIT – B V Raju Institute of Technology,Narsapur Medak,principal@bvrit.ac.in,https://in.linkedin.com/school/bv-raju-institute-of-technology-bvrit-/,https://www.bvrit.ac.in,4800,1620,70
+Telangana,64,SREENIDHI Institute of Science & Technology (SNIST),Ghatkesar Hyderabad,principal@sreenidhi.edu.in,https://in.linkedin.com/company/sreenidhiuniversity,https://www.sreenidhi.edu.in,5000,1700,68
+Telangana,65,MLR Institute of Technology,Dundigal Hyderabad,principal@mlrinstitutions.ac.in,https://by.linkedin.com/school/mlr-institute-of-technology/,https://www.mlrinstitutions.ac.in,4500,1500,62
+Telangana,66,CMR College of Engineering & Technology (CMRCET),Medchal Hyderabad,principal@cmrcet.ac.in,https://www.linkedin.com/school/cmrcetofficial/?originalSubdomain=in,https://www.cmrcet.ac.in,5200,1750,60
+Telangana,67,Malla Reddy College of Engineering & Technology (MRCET),Maisammaguda Hyderabad,principal@mrcet.ac.in,https://www.linkedin.com/school/malla-reddy-college-of-engineering-&-technology/,https://mrce.in/,7000,2200,65
+Telangana,68,Malla Reddy Engineering College (MREC),Maisammaguda Hyderabad,principal@mallareddyengg.ac.in,https://www.linkedin.com/company/mrce/about/,https://mrce.in/,5800,1900,58
+Telangana,69,G Narayanamma Institute of Technology & Science (GNITS),Shaikpet Hyderabad,principal@gnits.ac.in,https://in.linkedin.com/school/gnits-official/,https://www.gnits.ac.in,4000,1350,62
+Telangana,70,CMR Institute of Technology (CMRIT Hyderabad),Kandlakoya Hyderabad,principal@cmriths.ac.in,https://www.linkedin.com/school/cmrittelangana/?originalSubdomain=in,https://cmrithyderabad.edu.in/,4500,1500,55
+Telangana,71,Vardhaman College of Engineering,Shamshabad Hyderabad,principal@vardhaman.org,https://www.linkedin.com/school/vardhaman/,https://www.vardhaman.org,6000,1950,58
+Telangana,72,VBIT – Vignana Bharathi Institute of Technology,Aushapur Hyderabad,principal@vbit.ac.in,https://in.linkedin.com/school/vignanabharathiinstituteoftechnology/,https://vbithyd.ac.in/,5500,1800,55
+Telangana,73,ACE Engineering College,Ghatkesar Hyderabad,principal@aceec.ac.in,https://www.linkedin.com/school/ace-engineering-college-hyderabad/,https://www.aceec.ac.in,4500,1450,48
+Telangana,74,Guru Nanak Institutions Technical Campus (GNITC),Ibrahimpatnam Hyderabad,gnitc@gniengg.ac.in,https://www.linkedin.com/school/guru-nanak-institutions-technical-campus/?originalSubdomain=in,https://www.gniindia.org/gnitc/,5000,1600,48
+Telangana,75,Geethanjali College of Engineering & Technology (GCET),Keesara Hyderabad,principal@geethanjaliinstitutions.com,https://www.linkedin.com/school/gctcportal/?originalSubdomain=in,https://www.geethanjaliinstitutions.com,5500,1750,45
+Telangana,76,Kommuri Pratap Reddy Institute of Technology (KPRIT),Ghatkesar Hyderabad,principal@kprit.ac.in,https://www.linkedin.com/school/kommuri-pratap-reddy-institute-of-technology/?originalSubdomain=in,https://kpritech.ac.in/,4200,1350,40
+Telangana,77,Vidya Jyothi Institute of Technology (VJIT),Aziz Nagar Hyderabad,principal@vjit.ac.in,https://www.linkedin.com/school/vidya-jyothi-institute-of-technology/people/,https://www.vjit.ac.in,4000,1300,40
+Telangana,78,Avanthi Institute of Engineering & Technology,Bhongir Hyderabad,principal@aiet.ac.in,https://www.linkedin.com/company/aietg/,https://aietg.ac.in/,4500,1400,35
+Telangana,79,Marri Laxman Reddy Institute of Technology & Management (MLRITM),Dundigal Hyderabad,principal@mlritm.ac.in,https://www.linkedin.com/school/marri-educational-society's-marri-laxman-reddy-institute-of-technology-and-management/?originalSubdomain=in,https://www.mlritm.ac.in,4200,1350,35
+Telangana,80,TKR College of Engineering & Technology,Meerpet Hyderabad,principal@tkrcet.com,https://www.linkedin.com/school/teegala-krishna-reddy-engineering-college/?originalSubdomain=in,https://www.tkrcet.com,4000,1280,32
+Telangana,81,HITAM – Hyderabad Institute of Technology and Management,Gowdavelli Hyderabad,principal@hitam.org,https://www.linkedin.com/school/hitamhyderabad/?originalSubdomain=my,https://www.hitam.org,5000,1600,40
+Telangana,82,Lords Institute of Engineering & Technology,Himayatnagar Hyderabad,principal@lords.ac.in,https://www.linkedin.com/school/lords-institute-of-engineering-&-technology/?originalSubdomain=in,https://www.lords.ac.in,3800,1200,30
+Telangana,83,St. Mary's Engineering College (SMEC),Deshmukhi Hyderabad,principal@stmarys.ac.in,https://www.linkedin.com/school/st-mary's-university-twickenham/,https://www.stmarys.ac.in,3800,1200,28
+Telangana,84,KG Reddy College of Engineering & Technology (KGRCET),Chilkur Hyderabad,principal@kgr.ac.in,https://www.linkedin.com/school/kg-reddy-college-of-engineering-and-technology/,https://kgr.ac.in/,5000,1580,35
+Telangana,85,SR Engineering College (SREC),Ananthasagar Warangal,srec@srecwarangal.ac.in,https://www.linkedin.com/school/srecwarangal/,https://www.srecwarangal.ac.in,5500,1750,40
+Telangana,86,Balaji Institute of Technology & Science (BITS Warangal),Laknepally Warangal,principal@bits-warangal.ac.in,https://www.linkedin.com/company/bits-wgl/?originalSubdomain=in,https://bitswgl.ac.in/,4500,1400,32
+Telangana,87,Nalla Malla Reddy Engineering College (NMREC),Divyanagar Hyderabad,principal@nmrec.edu.in,https://www.linkedin.com/school/nmrecofficial/,https://www.nmrec.edu.in,4000,1250,28
+Telangana,88,Aurora's Engineering College (AEC),Bhongir Hyderabad,principal@aec.edu.in,https://www.linkedin.com/company/american-english-college/,https://www.aec.edu.in,4200,1300,25
+Telangana,89,Newton's Institute of Engineering (NIE Macherla),Macherla Hyderabad region,principal@newtonsinstitute.ac.in,https://www.linkedin.com/school/newtons-institute-of-engineering-nie/,https://newtonsnie.co.in/subpage.php?submenu_id=45,3500,1050,22
+Telangana,90,Sreyas Institute of Engineering & Technology (SIET),Nagole Hyderabad,principal@sreyas.ac.in,https://www.linkedin.com/school/sreyasinstitute/,https://www.sreyas.ac.in,3800,1150,24
+Telangana,91,Global Institute of Engineering & Technology (GIET),Moinabad Hyderabad,principal@globalinstituteofengg.com,https://www.linkedin.com/in/global-engineering-10a084212/,https://www.globalhyd.edu.in/,4000,1200,24
+Telangana,92,Stanley College of Engineering & Technology for Women,Abids Hyderabad,principal@stanley.edu.in,https://www.linkedin.com/company/stanleyhyd/?originalSubdomain=in,https://www.stanley.edu.in,3000,900,20
+Telangana,93,Brilliant Grammar School Educational Society Institutes (BVRIT HYDERABAD),Nizampet Hyderabad,principal@bvrith.ac.in,https://www.linkedin.com/company/brilliant-grammar-school-educational-society-s-group-of-institutions-engineering-and-pharmacy/,https://www.bgiic.ac.in/,3200,980,20
+Telangana,94,Holy Mary Institute of Technology & Science (HITS Hyderabad),Bogaram Hyderabad,principal@holymaryits.ac.in,https://www.linkedin.com/school/holy-mary-institute-of-technology-and-science/?originalSubdomain=in,https://www.hits.ac.in/,3500,1050,20
+Telangana,95,Siddharth Institute of Engineering & Technology (SIETK),Puttur Hyderabad region,principal@sietk.org,https://www.linkedin.com/school/holy-mary-institute-of-technology-and-science/?originalSubdomain=in,https://www.sietk.org,4500,1350,24
+Telangana,96,Vignan's Institute of Information Technology (VIIT),Visakhapatnam-Hyderabad region,principal@vignanits.ac.in,https://www.linkedin.com/school/vignan-institute-of-technology-&-sciences/,https://www.vignanits.ac.in,4800,1480,28
+Telangana,97,Swarna Bharathi Institute of Science & Technology (SBIST),Khammam Hyderabad region,principal@sbi.org.in,https://www.linkedin.com/company/swarna-bharathi-institute-of-science-and-technology/?originalSubdomain=in,https://www.sbit.ac.in/,3200,950,18
+Telangana,98,Indur Institute of Engineering & Technology (INDT),Siddipet Hyderabad region,principal@induriet.ac.in,https://www.linkedin.com/in/indur-eee-b8659035/,https://www.induriet.edu.in/,3000,880,16
+Telangana,99,Kakatiya Institute of Technology & Science (KITS Warangal),Warangal Hyderabad region,principal@kitsw.ac.in,https://www.linkedin.com/school/kakatiya-institute-of-technology-and-science/?originalSubdomain=in,https://www.kitsw.ac.in,5000,1550,30
+Karnataka,100,Manipal Institute of Technology (MIT),Manipal Udupi,office.mit@manipal.edu,https://www.linkedin.com/school/manipal-institute-of-technology/,https://www.manipal.edu/mit.html,15000,6200,780
+Karnataka,101,RV College of Engineering (RVCE),Bengaluru,principal@rvce.edu.in,https://www.linkedin.com/school/rvcengineering/,https://rvce.edu.in/,6500,812,380
+Karnataka,102,MS Ramaiah Institute of Technology (MSRIT),Bengaluru,registrar_academic@msrit.edu,https://www.linkedin.com/school/m.s.-ramaiah-institute-of-technology/,https://www.msrit.edu,7000,1892,350
+Karnataka,103,BMS College of Engineering (BMSCE),Bengaluru,info@bmsce.ac.in,https://www.linkedin.com/school/b.-m.-s.-college-of-engineering/,https://www.bmsce.ac.in/,6800,968,310
+Karnataka,104,PES University,Bengaluru,admissions@pes.edu,https://www.linkedin.com/school/pesuniversity/,https://pes.edu/,9000,3800,400
+Karnataka,105,Dayananda Sagar College of Engineering (DSCE),Bengaluru,admissions@dayanandasagar.edu,https://www.linkedin.com/in/dsceofficial/,https://www.dsce.edu.in/,5500,2100,240
+Karnataka,106,JSS Science and Technology University (JSSTU),Mysuru,enquire@jssstuniv.in,https://www.linkedin.com/school/jss-science-and-technology-university/,https://jssstuniv.in/#/,6000,2200,220
+Karnataka,107,NIE Institute of Technology (NIEIT),Mysuru,principal@nie.ac.in,https://www.linkedin.com/school/nie-mysuru/,https://nie.ac.in/,4800,1750,175
+Karnataka,108,Bangalore Institute of Technology (BIT),Bengaluru,principal@bit-bangalore.edu.in,https://www.linkedin.com/school/bitsince1979/,https://bit-bangalore.edu.in/,5200,1950,160
+Karnataka,109,Sir M. Visvesvaraya Institute of Technology (Sir MVIT),Bengaluru,info@sirmvit.edu,https://www.linkedin.com/school/sir-m-visvesvaraya-institute-of-technology/,https://www.sirmvit.edu/,5000,2100,155
+Karnataka,110,CMR Institute of Technology (CMRIT),Bengaluru,info@cmrit.ac.in,https://www.linkedin.com/school/cmr-institute-of-technology/,https://www.cmrit.ac.in/,5000,1900,140
+Karnataka,111,New Horizon College of Engineering (NHCE),Bengaluru,registrar@newhorizonindia.edu,https://www.linkedin.com/school/nhceofficial/,https://newhorizoncollegeofengineering.in/,5500,2000,145
+Karnataka,112,Siddaganga Institute of Technology (SIT),Tumakuru,principal@sit.ac.in,https://www.linkedin.com/school/sit-tumkur/,https://www.sit.ac.in,7000,2600,160
+Karnataka,113,Nitte Meenakshi Institute of Technology (NMIT),Bengaluru,enquiry@nitte.edu.,https://www.linkedin.com/school/nmit-bangalore/,https://nitte.edu.in/nmit/,5800,2200,135
+Karnataka,114,RNS Institute of Technology (RNSIT),Bengaluru,principal@rnsit.ac.in,https://www.linkedin.com/company/rnsit-official/,https://www.rnsit.ac.in/,5500,2100,130
+Karnataka,115,UVCE – University Visvesvaraya College of Engineering,Bengaluru,info@campusuvce.in,https://www.linkedin.com/company/university-visvesvaraya-college-of-engineering-uvce/,https://uvce.ac.in/,4500,1600,115
+Karnataka,116,Global Academy of Technology (GAT),Bengaluru,info@gat.ac.in,https://www.linkedin.com/school/global-academy-of-technology/,https://www.gat.ac.in/,4800,1700,105
+Karnataka,117,Alliance University (School of Engineering),Bengaluru,enquiry@alliance.edu.in,https://www.linkedin.com/school/allianceuniofcl/,https://www.alliance.edu.in/,3500,1300,150
+Karnataka,118,East West Institute of Technology (EWIT),Bengaluru,principal@ewit.edu.in,,https://ewit.edu.in/,4200,1450,80
+Karnataka,119,Acharya Institute of Technology (AIT),Bengaluru,admissions@acharya.ac.in,https://www.linkedin.com/school/acharya-institutes/,https://www.ait.ac.in/,5500,1950,110
+Karnataka,120,BMS Institute of Technology (BMSIT),Bengaluru,principal@bmsit.in,https://www.linkedin.com/school/bms-institute-of-technology-and-management/,https://bmsit.ac.in/,5000,1900,118
+Karnataka,121,JSS Academy of Technical Education (JSSATE),Bengaluru,principal@jssateb.ac.in,https://www.linkedin.com/in/jssateb-bengaluru-3a432520a/,https://jssateb.ac.in/,5200,1850,115
+Karnataka,122,Amrita School of Engineering,Bengaluru,btech@amrita.edu,https://www.linkedin.com/school/amrita-vishwa-vidyapeetham-official/,https://www.amrita.edu/school/engineering/bengaluru/,4000,1550,140
+Karnataka,123,MVJ College of Engineering (MVJCE),Bengaluru,admissions@mvjce.edu.in,https://www.linkedin.com/school/mvj-college-of-engineering-bangalore-india/,https://mvjce.edu.in/,5000,1750,90
+Karnataka,124,Reva University (Engineering),Bengaluru,admissions@reva.edu.in,https://www.linkedin.com/school/reva-university/,https://www.reva.edu.in/,6000,2100,125
+Karnataka,125,Presidency University (Engineering),Bengaluru,info@presidencyuniversity.in,https://www.linkedin.com/school/presidency-university-india/,https://presidencyuniversity.in/,5000,1700,105
+Karnataka,126,KLE Technological University,Hubballi,info@kletech.ac.in,https://www.linkedin.com/school/kletechbvb/,https://www.kletech.ac.in/,8000,2800,145
+Karnataka,127,Ramaiah University of Applied Sciences (RUAS),Bengaluru,admissions@msruas.ac.in,https://www.linkedin.com/company/ramaiahuniversity/,https://www.msruas.ac.in/,7000,2500,132
+Karnataka,128,Srinivas Institute of Technology (SNIT),Mangaluru,principalsit@srinivasgroup.com,https://www.linkedin.com/school/sitmangalore/,https://sitmng.ac.in/,4500,1600,75
+Karnataka,129,Dr. Ambedkar Institute of Technology (Dr. AIT),Bengaluru,principal@drait.edu.in,https://www.linkedin.com/school/drait/,https://drait.edu.in/,4800,1650,85
+Karnataka,130,The Oxford College of Engineering (TOCE),Bengaluru,engprincipal@theoxford.edu,https://www.linkedin.com/in/the-oxford-college-of-engineering-bangalore-92634394/,https://www.theoxfordengg.org/,4500,1580,80
+Karnataka,131,Vemana Institute of Technology (VIT Bangalore),Bengaluru,info@vemanait.edu.in,https://www.linkedin.com/school/vemana-institute-of-technology-koramangala-bengaluru/,https://vemanait.edu.in/,3500,1200,65
+Karnataka,132,SDM College of Engineering and Technology (SDMCET),Dharwad,principal@sdmcet.ac.in,https://www.linkedin.com/company/sdmcetofficial/,https://sdmcet.ac.in/,5000,1750,95
+Karnataka,133,Nagarjuna College of Engineering & Technology (NCET),Bengaluru,info@ncetmail.com,https://www.linkedin.com/school/ncetbengaluru/,https://ncet.co.in/,4200,1480,72
+Karnataka,134,Malnad College of Engineering (MCE),Hassan,office@mcehassan.ac.in,https://www.linkedin.com/school/malnad-college-of-engineering/,https://www.mcehassan.ac.in/,4500,1550,80
+Karnataka,135,St. Joseph Engineering College (SJEC),Mangaluru,sjec@sjec.ac.in,https://www.linkedin.com/school/st-joseph-engineering-college-mangaluru/,https://sjec.ac.in/,4000,1400,85
+Karnataka,136,City Engineering College (CEC Bengaluru),Bengaluru,principal@cityengineeringcollege.ac.in,https://www.linkedin.com/in/city-college/,https://cityengineeringcollege.ac.in/,3000,980,52
+Karnataka,137,KLS Gogte Institute of Technology (KLSGIT),Belagavi,principal@git.edu,https://www.linkedin.com/company/klsgitbelagavi/,https://git.edu/,5000,1700,85
+Karnataka,138,Alva's Institute of Engineering & Technology (AIET),Mangaluru,principalaiet08@gmail.com,https://www.linkedin.com/school/aietmijar/,https://www.aiet.org.in/,3800,1280,65
+Karnataka,139,Sri Siddhartha Institute of Technology (SSIT),Tumakuru,principal@ssit.edu.in,https://www.linkedin.com/school/sri-siddhartha-institute-of-technology/,https://ssit.edu.in/college-overview.html,4500,1500,72
+Karnataka,140,NMAMIT – NMAM Institute of Technology,Nitte Karkala Udupi,principal_nmamit@nitte.edu.in,https://www.linkedin.com/school/nmam-institute-of-technology/,https://nitte.edu.in/nmamit/,5500,1800,110
+Karnataka,141,BNMIT – BNM Institute of Technology,Banashankari Bengaluru,principal@bnmit.org,https://www.linkedin.com/school/bnmit/,https://www.bnmit.org/,3200,405,72
+Karnataka,142,KLE Technological University (KLE Tech),Belagavi,principal.mss@kletech.ac.in,https://www.linkedin.com/school/kletechbvb/,https://www.kletech.ac.in/belagavi/,8000,2800,145
+Karnataka,143,SJBIT – S.J.B. Institute of Technology,Bengaluru,principal@sjbit.edu.in,https://www.linkedin.com/in/sjbit-bengaluru-34a401172/,https://sjbit.edu.in/,4500,1550,68
+Karnataka,144,Jain College of Engineering (JCE Belagavi),Belagavi,info@jainbgm.in,https://www.linkedin.com/school/jain-college-of-engineering/,https://www.jce.ac.in/,3200,980,42
+Karnataka,145,PESITM – PES Institute of Technology & Management,Shivamogga,pesitmoffice@pestrust.edu.in,https://www.linkedin.com/company/pesitmsmg/,https://pestrust.edu.in/pesitm,1862,620,35
+Karnataka,146,JNNCE – Jawaharlal Nehru National College of Engineering,Shivamogga,principal@jnnce.ac.in,https://www.linkedin.com/school/jawaharlal-nehru-national-college-of-engineering/,https://www.jnnce.ac.in,3500,1100,55
+Karnataka,147,Adichunchanagiri Institute of Technology,Chikkamagaluru,office@aitckm.in,https://www.linkedin.com/company/adichunchanagiri-institute-of-technology-chikkamagaluru/,https://aitckm.edu.in/,2400,720,28
